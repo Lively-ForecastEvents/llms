@@ -1,7 +1,7 @@
 # llms.txt for lively.nl
-# Last updated: 2026-11-23
+# Last updated: 2026-11-30
 # Generated automatically by Lively website scraper
-# Total pages: 267
+# Total pages: 293
 
 Contact: info@lively.nl
 
@@ -21,69 +21,69 @@ Data-Removal-Request: info@lively.nl
 # Public Pages with Detailed Metadata
 
 - url: https://www.lively.nl/en
-  title: Event Tech Agency | Specialized Agency in Event Technology for B2B Events
-  description: As an event tech agency, we offer innovative event software, flexible event registration software, event badge printing and b2b matchmaking software. Increase the impact of your business events wit...
+  title: Event Tech Agency | Event Technology for Business Events
+  description: Lively is an event tech agency that helps organisations with software for event registration, badge printing and B2B matchmaking. A practical solution for business events.
   language: en
-  lastmod: 2026-11-20T13:26:24.946Z
+  lastmod: 2026-11-28T08:13:35.142Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 7620
-  word_count: 977
-  main_headings: ['More control over your events.', 'Software', 'Our success stories']
+  tags: ['event', 'app', 'software']
+  content_length: 8814
+  word_count: 1155
+  main_headings: ['Get more from your events and technology', 'The right technology for every event', 'Our success stories']
 
 - url: https://www.lively.nl/de
-  title: Spezialisierte-Event-Tech Agentur für B2B Events
+  title: Event-Tech-Agentur | Event-Technologie für Business-Events
   description: Lively ist eine Event-Tech-Agentur, die Organisationen mit Software für Event-Registrierung, Badge-Druck und B2B-Matchmaking unterstützt. Eine praktische Lösung für Business-Events.
   language: de-DE
-  lastmod: 2026-11-20T13:26:24.946Z
+  lastmod: 2026-11-28T08:13:35.142Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 8099
-  word_count: 917
-  main_headings: ['Mehr Event-Innovation. Weniger Technik-Stress.', 'Leistungsumfang', 'Referenzen']
+  tags: ['event', 'app', 'software']
+  content_length: 9340
+  word_count: 1071
+  main_headings: ['Mehr aus Events und Technologie machen', 'Die richtige Technologie für jedes Event', 'Unsere Erfolgsgeschichten']
 
 - url: https://www.lively.nl
   title: Event Tech Agency | Gespecialiseerd Bureau in Event Technologie voor Zakelijke Evenementen
   description: Lively is een event tech agency dat organisaties helpt met software voor eventregistratie, badge printing en b2b matchmaking. Een praktische oplossing voor zakelijke evenementen.
   language: nl
-  lastmod: 2026-11-20T13:26:24.946Z
+  lastmod: 2026-11-28T08:13:35.142Z
   page_type: home
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 8865
-  word_count: 1140
-  main_headings: ['Meer grip op je events.', 'De juiste technologie voor elk event', 'Onze Succesverhalen']
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 8980
+  word_count: 1165
+  main_headings: ['Haal meer uit je events én technologie', 'De juiste technologie voor elk event', 'Onze Succesverhalen']
 
 - url: https://www.lively.nl/en/event-software
   title: Event Software & Technology | Always the right solution with our multi-tool offering
   description: Discover our complete suite of technologies for any business event. From event registration software and event badge printing to b2b matchmaking software and event apps. As your event tech agency, ...
   language: en
-  lastmod: 2026-01-22T10:26:21.692Z
+  lastmod: 2026-11-25T12:46:52.256Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 10447
-  word_count: 1312
+  tags: ['event', 'app', 'software']
+  content_length: 10500
+  word_count: 1316
   main_headings: ['pre', 'DURING', 'during']
 
 - url: https://www.lively.nl/de/event-software
   title: Event Software & Technologie | De juiste oplossing met ons complete aanbod
   description: Ontdek veelzijdige event software en event technologie voor elk type evenement. Van event registratie software en event badge printing tot b2b matchmaking software en event apps. Als jouw event tec...
   language: de-DE
-  lastmod: 2026-01-22T10:26:21.692Z
+  lastmod: 2026-11-25T12:46:52.256Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 11997
-  word_count: 1238
+  tags: ['event', 'app', 'software']
+  content_length: 12020
+  word_count: 1240
   main_headings: ['Pre-Event', 'Während', 'POST-Event']
 
 - url: https://www.lively.nl/event-software
   title: Event Software & Technologie | De juiste oplossing met ons complete aanbod
   description: Ontdek veelzijdige event software en event technologie voor elk type evenement. Van event registratie software en event badge printing tot b2b matchmaking software en event apps. Als jouw event tec...
   language: nl
-  lastmod: 2026-01-22T10:26:21.692Z
+  lastmod: 2026-11-25T12:46:52.256Z
   page_type: event-software
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 10767
-  word_count: 1319
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 10843
+  word_count: 1325
   main_headings: ['voor', 'tijdens', 'na']
 
 - url: https://www.lively.nl/en/knowledge/cases
@@ -91,9 +91,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-09T13:31:25.385Z
   page_type: en
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 3624
-  word_count: 336
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4385
+  word_count: 402
   main_headings: ['Cases', 'We are happy to help you', 'Get in touch']
 
 - url: https://www.lively.nl/de/know-how/cases
@@ -101,9 +101,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-09T13:31:25.385Z
   page_type: de
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 3790
-  word_count: 307
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4585
+  word_count: 364
   main_headings: ['Case Studies', 'Wir helfen Ihnen gerne weiter', 'Kostenloses Erstgespräch']
 
 - url: https://www.lively.nl/kennis/cases
@@ -111,9 +111,9 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-09T13:31:25.385Z
   page_type: kennis
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 4235
-  word_count: 383
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
+  content_length: 4090
+  word_count: 369
   main_headings: ['Cases', 'We helpen je graag verder', 'Vrijblijvend gesprek']
 
 - url: https://www.lively.nl/en/about-us
@@ -122,9 +122,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-11T11:17:19.621Z
   page_type: en
-  tags: ['software', 'about', 'event', 'app']
-  content_length: 4217
-  word_count: 502
+  tags: ['about', 'event', 'app', 'software']
+  content_length: 4268
+  word_count: 507
   main_headings: ['The Most Flexible and Innovative Event Tech Agency', 'What we do', 'History']
 
 - url: https://www.lively.nl/de/ueber-uns
@@ -133,9 +133,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-11T11:17:19.621Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 4606
-  word_count: 476
+  tags: ['event', 'app', 'software']
+  content_length: 4657
+  word_count: 481
   main_headings: ['Die flexibelste und innovativste Event-Tech-Agentur', 'Was machen wir?', 'Geschichte']
 
 - url: https://www.lively.nl/over-ons
@@ -144,40 +144,40 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-11T11:17:19.621Z
   page_type: over-ons
-  tags: ['software', 'registratie', 'about', 'event', 'app']
-  content_length: 4357
-  word_count: 507
+  tags: ['software', 'about', 'app', 'registratie', 'event']
+  content_length: 4408
+  word_count: 512
   main_headings: ['Het meest flexibele en innovatieve event tech bureau', 'wat wij doen', 'Geschiedenis']
 
 - url: https://www.lively.nl/en/congressen-conferenties
   title: Congressen & Conferenties
   language: en
-  lastmod: 2026-02-08T15:36:27.241Z
+  lastmod: 2026-11-26T14:51:10.856Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 5947
-  word_count: 769
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 5009
+  word_count: 652
   main_headings: ['Congressen & Conferenties', 'Uitnodigingen& Reminders', 'Uitnodigingen& Reminders']
 
 - url: https://www.lively.nl/de/kongresse-konferenzen
   title: Kongresse & Konferenzen
   description: Optimieren Sie Ihre Kongresse und Konferenzen mit unseren digitalen Tools – von Abstract Management über Teilnehmer-Apps bis zu interaktiven Reports. Für effiziente Abläufe und messbaren Erfolg.
   language: de-DE
-  lastmod: 2026-02-08T15:36:27.241Z
+  lastmod: 2026-11-26T14:51:10.856Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6036
-  word_count: 727
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 4990
+  word_count: 600
   main_headings: ['Congressen & Conferenties', 'Uitnodigingen& Reminders', 'Uitnodigingen& Reminders']
 
 - url: https://www.lively.nl/congressen-conferenties
   title: Congressen & Conferenties
   language: nl
-  lastmod: 2026-02-08T15:36:27.241Z
+  lastmod: 2026-11-26T14:51:10.856Z
   page_type: congressen-conferenties
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6536
-  word_count: 832
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 5127
+  word_count: 664
   main_headings: ['Congressen & Conferenties', 'Uitnodigingen& Reminders', 'Uitnodigingen& Reminders']
 
 - url: https://www.lively.nl/en/staging
@@ -185,7 +185,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T15:42:00.008Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 8819
   word_count: 1098
   main_headings: ['test osofijsd oijsdf das[pdfks', 'Projectmanagement & Setup', 'Complexe Registratie']
@@ -195,7 +195,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T15:42:00.008Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 9132
   word_count: 1027
   main_headings: ['test osofijsd oijsdf das[pdfks', 'Projectmanagement & Setup', 'Complexe Registratie']
@@ -205,7 +205,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T15:42:00.008Z
   page_type: staging
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 8853
   word_count: 1083
   main_headings: ['test osofijsd oijsdf das[pdfks', 'Projectmanagement & Setup', 'Complexe Registratie']
@@ -214,66 +214,66 @@ Data-Removal-Request: info@lively.nl
   title: Event Registration Software | Complete Event Registration Solution
   description: Make event registration easy with our flexible event registration software. From a customized event website invitations, badges and payments to lead scanning. We provide the setup, reports and on-s...
   language: en
-  lastmod: 2026-07-22T12:38:51.260Z
+  lastmod: 2026-11-26T14:56:27.795Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 4476
-  word_count: 567
+  tags: ['event', 'app', 'software']
+  content_length: 6811
+  word_count: 910
   main_headings: ['Event Registration', 'Projectmanagement & Setup', 'Complex Registrations']
 
 - url: https://www.lively.nl/de/expertise/event-registrierungs-software
   title: Software für Event-Registrierung | Komplettlösungen
   description: Vereinfachen Sie Event-Registrierung mit flexibler Software: individuelle Event-Website, Einladungen, Badges, Zahlungen, Lead-Scanning. Wir übernehmen Setup, Reports und Vor-Ort-Support.
   language: de-DE
-  lastmod: 2026-07-22T12:38:51.260Z
+  lastmod: 2026-11-26T14:56:27.795Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 4640
-  word_count: 485
+  tags: ['event', 'app', 'software']
+  content_length: 6961
+  word_count: 790
   main_headings: ['Registrierung', 'Projektmanagement & Setup', 'Komplexe Registrierung']
 
 - url: https://www.lively.nl/expertise/event-registratie-software
   title: Event Registratie Software | Complete Oplossingen voor Event Registratie
   description: Maak evenement registratie eenvoudig met onze flexibele event registratie software. Van een op maat gemaakte eventwebsite en uitnodigingen tot badges, betalingen en lead scanning. Wij verzorgen de ...
   language: nl
-  lastmod: 2026-07-22T12:38:51.260Z
+  lastmod: 2026-11-26T14:56:27.795Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 4596
-  word_count: 561
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 6961
+  word_count: 911
   main_headings: ['Event Registratie Software', 'Projectmanagement & Setup', 'Complexe Registratie']
 
 - url: https://www.lively.nl/en/expertise/event-badge-printing
   title: Event Badge Printing | Fast and Professional Check-in
   description: Make a strong first impression with event badge printing. Print badges on-site, make last-minute changes, and improve the visitor experience at your event. Choose a sustainable, efficient solution ...
   language: en
-  lastmod: 2026-10-23T09:56:03.995Z
+  lastmod: 2026-11-26T15:19:13.698Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 4434
-  word_count: 523
+  tags: ['event', 'app', 'software']
+  content_length: 6270
+  word_count: 810
   main_headings: ['Badge Printing & Checkin', 'Improve the On-Site Event Experience', 'Printers and Badges for Any Scale and Budget']
 
 - url: https://www.lively.nl/de/expertise/event-badge-druck
   title: Event-Badge-Druck | Schneller, professioneller Check-in
   description: Schneller und professioneller Badge-Druck vor Ort für exzellenten ersten Eindruck. Last-Minute-Änderungen möglich, optimierter Check-in-Flow. Nachhaltig und effizient.
   language: de-DE
-  lastmod: 2026-10-23T09:56:03.995Z
+  lastmod: 2026-11-26T15:19:13.698Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 4759
-  word_count: 481
+  tags: ['event', 'app', 'software']
+  content_length: 6554
+  word_count: 740
   main_headings: ['Badge-Druck & Check-In', 'Verbessern Sie das Onsite-Erlebnis', 'Flexible Druck- und Badge-Lösungen für jedes Event und Budget']
 
 - url: https://www.lively.nl/expertise/event-badge-printing
   title: Event Badge Printing | Snelle en Professionele Check-in
   description: Maak een sterke eerste indruk met event badge printing. Print badges on-site, voer last-minute wijzigingen door en verbeter de doorstroom bij jouw event. Kies voor een duurzame, efficiënte oplossin...
   language: nl
-  lastmod: 2026-10-23T09:56:03.995Z
+  lastmod: 2026-11-26T15:19:13.698Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 4452
-  word_count: 520
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 6337
+  word_count: 820
   main_headings: ['Badge Printing & Checkin', 'Verbeter de on-site eventbeleving', 'Printers en badges voor elke omvang en budget']
 
 - url: https://www.lively.nl/en/expertise/event-software-and-implementation
@@ -282,7 +282,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-10-23T09:55:43.379Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 5842
   word_count: 728
   main_headings: ['Event Software & Implementation', 'Our Trusted Technology Partners', 'Enterprise Ready']
@@ -293,7 +293,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-10-23T09:55:43.379Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 6137
   word_count: 640
   main_headings: ['Event Software & Umsetzung', 'Unsere Technologie-Partner', 'Enterprise Ready']
@@ -304,7 +304,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-10-23T09:55:43.379Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 6050
   word_count: 726
   main_headings: ['Event Software & Implementatie', 'Onze volwaardige technologiepartners', 'Enterprise Ready']
@@ -315,9 +315,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-10-23T09:45:19.615Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 3916
-  word_count: 451
+  tags: ['event', 'app', 'software']
+  content_length: 3921
+  word_count: 458
   main_headings: ['Full cycle Solution per event', 'Our specialists keep track of everything for you, paying attention to every detail.', 'How we work']
 
 - url: https://www.lively.nl/de/expertise/komplettloesung-mit-event-app
@@ -326,9 +326,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-10-23T09:45:19.615Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 4376
-  word_count: 418
+  tags: ['event', 'app', 'software']
+  content_length: 4393
+  word_count: 420
   main_headings: ['Komplettlösung für individuelle Events', 'Unsere Spezialisten behalten für Sie den Überblick über jedes Detail.', 'Unser Vorgehen']
 
 - url: https://www.lively.nl/expertise/totaaloplossing-met-event-app
@@ -337,18 +337,18 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-10-23T09:45:19.615Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 4023
-  word_count: 443
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 4039
+  word_count: 446
   main_headings: ['Totaaloplossing voor individuele events', 'Onze specialisten houden voor jou het overzicht, over elk detail.', 'Werkwijze']
 
 - url: https://www.lively.nl/en/expertise/event-tech-consultancy-and-integrations
   title: Event Tech Consultancy & Integrations | Meet Our Event Tech Specialists
   description: Make sure your software works together seamlessly with the help of our event tech consultancy and integrations. As event tech specialists, we integratie tools such as CRMs (HubSpot, Salesforce) , r...
   language: en
-  lastmod: 2026-10-23T09:56:35.104Z
+  lastmod: 2026-11-26T15:21:57.781Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 4074
   word_count: 481
   main_headings: ['Consultancy & Integrations', 'We Build 100+ Integrations Annually', 'Quickscan Workshop']
@@ -357,9 +357,9 @@ Data-Removal-Request: info@lively.nl
   title: Beratung & Daten-Integration | Expertise unserer Event-Tech-Agentur
   description: Lassen Sie Ihre Systeme nahtlos miteinander kommunizieren, mit Hilfe unserer Event-Tech-Beratung und Daten-Integrationen. Als Event-Tech-Spezialisten verbinden wir Tools wie CRMs (HubSpot, Salesfor...
   language: de-DE
-  lastmod: 2026-10-23T09:56:35.104Z
+  lastmod: 2026-11-26T15:21:57.781Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 4279
   word_count: 429
   main_headings: ['Beratung & Daten-Integration', 'Wir realisieren 100+ Integreationen pro Jahr', 'Quickscan Workshop']
@@ -368,9 +368,9 @@ Data-Removal-Request: info@lively.nl
   title: Event Tech Consultancy & Integraties | Maak Kennis Met Event Tech Specialisten
   description: Laat jouw systemen naadloos samenwerken met de hulp van onze event tech consultancy en integraties. Als event tech specialisten koppelen we tools zoals CRM’s (HubSpot, Salesforce) en event apps. Be...
   language: nl
-  lastmod: 2026-10-23T09:56:35.104Z
+  lastmod: 2026-11-26T15:21:57.781Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 4076
   word_count: 468
   main_headings: ['Consultancy & Integraties', 'Wij bouwen 100+ integraties per jaar', 'Quickscan Workshop']
@@ -379,33 +379,33 @@ Data-Removal-Request: info@lively.nl
   title: B2B Matchmaking Software | Event Matchmaking App & Tools
   description: Boost valuable connections at your event with AI-driven matchmaking tools. Our b2b matchmaking software and event matchmaking app provides smart links, swipe-to-match, speeddates and networking tab...
   language: en
-  lastmod: 2026-11-20T13:43:46.529Z
+  lastmod: 2026-11-26T15:21:57.791Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 5169
-  word_count: 651
+  tags: ['event', 'app', 'software']
+  content_length: 6946
+  word_count: 932
   main_headings: ['Event Apps & Matchmaking', 'Key features', 'Your entire event, in their pocket']
 
 - url: https://www.lively.nl/de/expertise/eventapp-und-b2b-matchmaking-software
   title: B2B Matchmaking Software | Event Matchmaking App & Tools
   description: Generieren Sie wertvolle Kontakte auf Ihrem Event – mit KI-gestütztem B2B-Matchmaking. Unsere Event-App bringt die richtigen Menschen zusammen: mit intelligentem Matching, Swipe-to-Match, Speed-Dat...
   language: de-DE
-  lastmod: 2026-11-20T13:43:46.529Z
+  lastmod: 2026-11-26T15:21:57.791Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 5641
-  word_count: 599
+  tags: ['event', 'app', 'software']
+  content_length: 7421
+  word_count: 853
   main_headings: ['Event App & Matchmaking', 'Kernfunktionen für Networking', 'Technologie-Partner: Grip']
 
 - url: https://www.lively.nl/expertise/eventapp-en-b2b-matchmaking-software
   title: B2B Matchmaking Software | Event Matchmaking App & Tools
   description: Boost waardevolle connecties op jouw event met AI-gedreven matchmaking tools. Onze b2b matchmaking software en event matchmaking app zorgen voor slimme koppelingen, swipe-to-match, speeddates en ne...
   language: nl
-  lastmod: 2026-11-20T13:43:46.529Z
+  lastmod: 2026-11-26T15:21:57.791Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 5222
-  word_count: 627
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 7091
+  word_count: 926
   main_headings: ['Event App & Matchmaking', 'Onmisbare modules', 'Altijd binnen handbereik']
 
 - url: https://www.lively.nl/en/prices
@@ -413,7 +413,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-07-30T13:30:38.781Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 8795
   word_count: 1155
   main_headings: ['Prices', 'registration', 'event app']
@@ -424,7 +424,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-07-30T13:30:38.781Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 10015
   word_count: 1087
   main_headings: ['Preise', 'REGISTRIERUNG', 'event app']
@@ -434,7 +434,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-07-30T13:30:38.781Z
   page_type: prijzen
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 9063
   word_count: 1128
   main_headings: ['Prijzen', 'registratie', 'event app']
@@ -444,9 +444,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-09-15T14:11:15.880Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 5293
-  word_count: 580
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 5972
+  word_count: 649
   main_headings: ['Insights', 'We are happy to help you', 'Get in touch']
 
 - url: https://www.lively.nl/de/know-how/insights
@@ -454,9 +454,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-09-15T14:11:15.880Z
   page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 5571
-  word_count: 542
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 6264
+  word_count: 588
   main_headings: ['Insights', 'Wir helfen Ihnen gerne weiter', 'Kostenloses Erstgespräch']
 
 - url: https://www.lively.nl/kennis/insights
@@ -464,7 +464,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-09-15T14:11:15.880Z
   page_type: kennis
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 5978
   word_count: 634
   main_headings: ['Insights', 'We helpen je graag verder', 'Vrijblijvend gesprek']
@@ -474,7 +474,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T12:28:02.642Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2699
   word_count: 272
   main_headings: ['Videos', 'Software Implementation', 'Registration']
@@ -484,7 +484,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T12:28:02.642Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2894
   word_count: 251
   main_headings: ['Videos', 'Software Implementierung', 'Registrierung']
@@ -494,7 +494,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T12:28:02.642Z
   page_type: kennis
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2727
   word_count: 274
   main_headings: ['Videos', 'Software Implementatie', 'Registratie']
@@ -504,9 +504,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-01-22T10:04:40.900Z
   page_type: en
-  tags: ['software', 'contact', 'event', 'app']
-  content_length: 7504
-  word_count: 1053
+  tags: ['contact', 'event', 'app', 'software']
+  content_length: 7555
+  word_count: 1058
   main_headings: ['We are happy to help you', 'FAQ', 'The Team']
 
 - url: https://www.lively.nl/de/contact
@@ -514,9 +514,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-01-22T10:04:40.900Z
   page_type: de
-  tags: ['software', 'contact', 'event', 'app']
-  content_length: 8590
-  word_count: 1046
+  tags: ['contact', 'event', 'app', 'software']
+  content_length: 8641
+  word_count: 1051
   main_headings: ['Wir helfen Ihnen gerne weiter', 'Häufig gestellte Fragen', 'Unser Team']
 
 - url: https://www.lively.nl/contact
@@ -524,9 +524,9 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-01-22T10:04:40.900Z
   page_type: contact
-  tags: ['software', 'registratie', 'event', 'app', 'contact']
-  content_length: 7758
-  word_count: 1045
+  tags: ['software', 'contact', 'app', 'registratie', 'event']
+  content_length: 7809
+  word_count: 1050
   main_headings: ['Wij helpen je graag verder', 'Veelgestelde vragen', 'Het Team']
 
 - url: https://www.lively.nl/en/about-us/vacatures
@@ -534,9 +534,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-04-07T11:58:59.790Z
   page_type: en
-  tags: ['software', 'about', 'event', 'app']
-  content_length: 3605
-  word_count: 424
+  tags: ['about', 'event', 'app', 'software']
+  content_length: 3656
+  word_count: 429
   main_headings: ['Join our growing Tech Agency', 'Working at Lively', 'open vacancies']
 
 - url: https://www.lively.nl/de/ueber-uns/offene-stellen
@@ -544,9 +544,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-04-07T11:58:59.790Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 3988
-  word_count: 396
+  tags: ['event', 'app', 'software']
+  content_length: 4039
+  word_count: 401
   main_headings: ['Schließen Sie sich unserer wachsenden Tech-Agentur an', 'Arbeiten bei Lively', 'Offene Stellen']
 
 - url: https://www.lively.nl/over-ons/vacatures
@@ -554,9 +554,9 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-04-07T11:58:59.790Z
   page_type: over-ons
-  tags: ['software', 'registratie', 'about', 'event', 'app']
-  content_length: 4292
-  word_count: 507
+  tags: ['software', 'about', 'app', 'registratie', 'event']
+  content_length: 4343
+  word_count: 512
   main_headings: ['Sluit je aan bij onze groeiende Tech Agency', 'Werken bij Lively', 'openstaande vacatures']
 
 - url: https://www.lively.nl/en/demo-request
@@ -564,9 +564,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-31T14:21:11.299Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 7575
-  word_count: 1062
+  tags: ['event', 'app', 'software']
+  content_length: 7626
+  word_count: 1067
   main_headings: ['Personal Demo', 'FAQ', 'The Team']
 
 - url: https://www.lively.nl/de/demo-anfragen
@@ -574,9 +574,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-31T14:21:11.299Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 8657
-  word_count: 1056
+  tags: ['event', 'app', 'software']
+  content_length: 8708
+  word_count: 1061
   main_headings: ['Kostenlose Demo', 'FAQs', 'Unser Team']
 
 - url: https://www.lively.nl/demo-aanvragen
@@ -584,9 +584,9 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-31T14:21:11.299Z
   page_type: demo-aanvragen
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 7809
-  word_count: 1051
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 7860
+  word_count: 1056
   main_headings: ['Gratis Demo', 'Veelgestelde vragen', 'Het Team']
 
 - url: https://www.lively.nl/en/quote-request
@@ -594,9 +594,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-31T14:22:13.803Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 7586
-  word_count: 1066
+  tags: ['event', 'app', 'software']
+  content_length: 7637
+  word_count: 1071
   main_headings: ['Request a Quote Today', 'FAQ', 'The Team']
 
 - url: https://www.lively.nl/de/preiskalkulation
@@ -604,9 +604,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-31T14:22:13.803Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 8595
-  word_count: 1040
+  tags: ['event', 'app', 'software']
+  content_length: 8646
+  word_count: 1045
   main_headings: ['Preiskalkulation', 'FAQs', 'Unser Team']
 
 - url: https://www.lively.nl/prijsberekening
@@ -614,9 +614,9 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-31T14:22:13.803Z
   page_type: prijsberekening
-  tags: ['software', 'registratie', 'pricing', 'event', 'app']
-  content_length: 7812
-  word_count: 1048
+  tags: ['software', 'app', 'registratie', 'pricing', 'event']
+  content_length: 7863
+  word_count: 1053
   main_headings: ['Prijsberekening', 'Veelgestelde vragen', 'Het Team']
 
 - url: https://www.lively.nl/en/knowledge/webinars-events
@@ -624,7 +624,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-11-05T13:54:46.568Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2528
   word_count: 265
   main_headings: ['Webinars &\xa0Events', 'Matchmaking', 'Tradeshow']
@@ -634,7 +634,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-11-05T13:54:46.568Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2651
   word_count: 239
   main_headings: ['Webinars &\xa0Events', 'Matchmaking', 'Messen']
@@ -644,7 +644,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-11-05T13:54:46.568Z
   page_type: kennis
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2534
   word_count: 257
   main_headings: ['Webinars &\xa0Events', 'Matchmaking', 'Beurs']
@@ -654,7 +654,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-07-22T12:35:29.505Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 6848
   word_count: 927
   main_headings: ['Privacy & Cookie Policy', 'Privacy Statement', 'Your Account']
@@ -664,7 +664,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-07-22T12:35:29.505Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 8170
   word_count: 873
   main_headings: ['Datenschutz & Cookie Policy', 'Datenschutzerklärung', 'Ihr Account']
@@ -674,7 +674,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-07-22T12:35:29.505Z
   page_type: privacy-policy-cookie-policy
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 6886
   word_count: 925
   main_headings: ['Privacy & Cookie Policy', 'Privacy Statement', 'Your Account']
@@ -684,7 +684,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-21T13:29:27.474Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 1259
   word_count: 141
   main_headings: ['Thank you!']
@@ -694,7 +694,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-21T13:29:27.474Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 1286
   word_count: 118
   main_headings: ['Danke!']
@@ -704,7 +704,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-21T13:29:27.474Z
   page_type: bedankt-demo-aanvragen
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 1261
   word_count: 137
   main_headings: ['Bedankt!']
@@ -714,7 +714,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-21T13:29:13.857Z
   page_type: en
-  tags: ['software', 'contact', 'event', 'app']
+  tags: ['contact', 'event', 'app', 'software']
   content_length: 1277
   word_count: 143
   main_headings: ['Thank you!']
@@ -724,7 +724,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-21T13:29:13.857Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 1295
   word_count: 122
   main_headings: ['Danke!']
@@ -734,7 +734,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-21T13:29:13.857Z
   page_type: bedankt-utm-nooverride-1
-  tags: ['software', 'registratie', 'event', 'app', 'contact']
+  tags: ['software', 'contact', 'app', 'registratie', 'event']
   content_length: 1272
   word_count: 137
   main_headings: ['Bedankt!']
@@ -744,7 +744,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-21T13:21:48.072Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 1283
   word_count: 143
   main_headings: ['Thank you!']
@@ -754,7 +754,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-21T13:21:48.072Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 1299
   word_count: 117
   main_headings: ['Danke!']
@@ -764,7 +764,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-21T13:21:48.072Z
   page_type: bedankt-prijsberekening-utm-nooverride-1
-  tags: ['software', 'registratie', 'pricing', 'event', 'app']
+  tags: ['software', 'app', 'registratie', 'pricing', 'event']
   content_length: 1278
   word_count: 136
   main_headings: ['Bedankt!']
@@ -774,9 +774,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T15:42:00.396Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 2071
-  word_count: 223
+  tags: ['event', 'app', 'software']
+  content_length: 2490
+  word_count: 282
   main_headings: ['We are happy to help you', 'Get in touch', 'Demo']
 
 - url: https://www.lively.nl/de/newsletter
@@ -784,9 +784,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T15:42:00.396Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 2482
-  word_count: 242
+  tags: ['event', 'app', 'software']
+  content_length: 2917
+  word_count: 292
   main_headings: ['Melden Sie sich für unseren Newsletter an.', 'Wir helfen Ihnen gerne weiter', 'Kostenloses Erstgespräch']
 
 - url: https://www.lively.nl/nieuwsbrief
@@ -794,7 +794,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T15:42:00.396Z
   page_type: nieuwsbrief
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2803
   word_count: 321
   main_headings: ['Meld je aan voor de nieuwsbrief!', 'We helpen je graag verder', 'Vrijblijvend gesprek']
@@ -804,7 +804,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-21T13:29:06.965Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 1282
   word_count: 141
   main_headings: ['Thank you!']
@@ -814,7 +814,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-21T13:29:06.965Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 1352
   word_count: 128
   main_headings: ['Danke!']
@@ -824,7 +824,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-21T13:29:06.965Z
   page_type: bedankt-nieuwsbrief
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 1276
   word_count: 139
   main_headings: ['Bedankt!']
@@ -833,34 +833,34 @@ Data-Removal-Request: info@lively.nl
   title: Event Software & Implementation | Your Partner in Event Software
   description: Discover the best event management and event engagement software for your team. From selection to implementation: we advise, onboard and integrate with platforms such as Swoogo, Grip and Cvent. Tra...
   language: en
-  lastmod: 2026-10-23T09:58:26.390Z
+  lastmod: 2026-11-26T14:30:28.992Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 6427
-  word_count: 797
-  main_headings: ['Event Software & Implementation', 'Training &\xa0Premium Support', 'Consultancy & Integrations']
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 6726
+  word_count: 834
+  main_headings: ['Event Software & Implementation', 'Eén flexibel platform voor al je events', 'Training &\xa0Premium Support']
 
 - url: https://www.lively.nl/de/expertise/event-software-und-umsetzung-copy
   title: Event-Software & Implementierung | Ihr Partner für die Umsetzung
   description: Von Auswahl bis Implementierung: Event-Software-Beratung, Training, Integration (Swoogo, Grip, Cvent). Transparent, skalierbar und zertifiziert.
   language: de-DE
-  lastmod: 2026-10-23T09:58:26.390Z
+  lastmod: 2026-11-26T14:30:28.992Z
   page_type: de
-  tags: ['software', 'event', 'app']
-  content_length: 6715
-  word_count: 708
-  main_headings: ['Event Software & Umsetzung', 'Training &\xa0Premium Support', 'Beratung & Daten-Integration']
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 7014
+  word_count: 745
+  main_headings: ['Event Software & Umsetzung', 'Eén flexibel platform voor al je events', 'Training &\xa0Premium Support']
 
 - url: https://www.lively.nl/expertise/swoogo-certified-partner
   title: Swoogo Certified Partner
   description: Ontdek Swoogo voor jouw evenementen. Van implementatie tot integraties: wij adviseren, trainen en integreren het Swoogo platform voor jouw organisatie. Een transparant, schaalbaar en altijd complia...
   language: nl
-  lastmod: 2026-10-23T09:58:26.390Z
+  lastmod: 2026-11-26T14:30:28.992Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6506
-  word_count: 785
-  main_headings: ['Swoogo Implementatie', 'Training &\xa0Premium Support', 'Consultancy & Integraties']
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 6805
+  word_count: 822
+  main_headings: ['Swoogo Implementatie', 'Eén flexibel platform voor al je events', 'Training &\xa0Premium Support']
 
 - url: https://www.lively.nl/en/expertise/ai-meeting-roulette
   title: Event Badge Printing | Fast and Professional Check-in
@@ -868,7 +868,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-04-07T14:59:05.745Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 4745
   word_count: 602
   main_headings: ['AI Meeting Roulette', 'Every meeting is full of potential', 'For new customers with a full cycle solution!']
@@ -879,7 +879,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-04-07T14:59:05.745Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 5086
   word_count: 520
   main_headings: ['Meeting Roulette', 'Jedes Meeting zählt', 'Speziell für Neukunden: Ihre Komplettlösung!']
@@ -890,7 +890,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-04-07T14:59:05.745Z
   page_type: expertise
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 4673
   word_count: 550
   main_headings: ['AI Meeting Roulette', 'Elke ontmoeting is kansrijk', 'Speciaal voor nieuwe klanten met een totaaloplossing!']
@@ -901,7 +901,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-03-06T09:06:51.743Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 4453
   word_count: 523
   main_headings: ['On-site Event Badge Printing', 'Improve the On-Site Event Experience', 'Printers and Badges for Any Scale and Budget']
@@ -912,7 +912,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-03-06T09:06:51.743Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 4774
   word_count: 481
   main_headings: ['Badge-Druck & Check-In', 'Verbessern Sie das Onsite-Erlebnis', 'Flexible Druck- und Badge-Lösungen für jedes Event und Budget']
@@ -923,7 +923,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-03-06T09:06:51.743Z
   page_type: event-badge-printing
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 4428
   word_count: 506
   main_headings: ['On-site Event Badge Printing', 'Verbeter de on-site eventbeleving', 'Printers en badges voor elke omvang en budget']
@@ -934,7 +934,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-03-06T09:17:49.322Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 5181
   word_count: 651
   main_headings: ['Event Apps & Matchmaking', 'Key features', 'Your entire event, in their pocket']
@@ -945,7 +945,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-03-06T09:17:49.322Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 5660
   word_count: 600
   main_headings: ['Event App voor Jouw Deelnemers', 'Kernfunktionen für Networking', 'Technologie-Partner: Grip']
@@ -956,62 +956,62 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-03-06T09:17:49.322Z
   page_type: event-app
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 5013
-  word_count: 598
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 5027
+  word_count: 600
   main_headings: ['Event App voor Jouw Deelnemers', 'Onmisbare modules', 'Altijd binnen handbereik']
 
 - url: https://www.lively.nl/en/alternatief-momice
   title: Momice alternatief? Vergelijk Lively en Momice
   description: Op zoek naar een alternatief voor Momice? Vergelijk eventregistratie, integraties, check-in en support. Ontdek Lively voor zakelijke events.
   language: en
-  lastmod: 2026-11-18T12:48:10.597Z
+  lastmod: 2026-11-26T16:13:42.984Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6384
-  word_count: 824
-  main_headings: ['Op zoek naar een alternatief voor Momice?', 'Meer mogelijkheden voor jouw eventorganisatie', 'De kracht van Swoogo. De support van Lively.']
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 12625
+  word_count: 1448
+  main_headings: ['Op zoek naar een alternatief voor Momice?', 'Meer mogelijkheden voor jouw eventorganisatie', 'Wat gebruikers beoordelen']
 
 - url: https://www.lively.nl/de/alternatief-momice
   title: Momice alternatief? Vergelijk Lively en Momice
   description: Op zoek naar een alternatief voor Momice? Vergelijk eventregistratie, integraties, check-in en support. Ontdek Lively voor zakelijke events.
   language: de-DE
-  lastmod: 2026-11-18T12:48:10.597Z
+  lastmod: 2026-11-26T16:13:42.984Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6507
-  word_count: 781
-  main_headings: ['Op zoek naar een alternatief voor Momice?', 'Meer mogelijkheden voor jouw eventorganisatie', 'De kracht van Swoogo. De support van Lively.']
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 11796
+  word_count: 1345
+  main_headings: ['Op zoek naar een alternatief voor Momice?', 'Meer mogelijkheden voor jouw eventorganisatie', 'Wat gebruikers beoordelen']
 
 - url: https://www.lively.nl/alternatief-momice
   title: Momice alternatief? Vergelijk Lively en Momice
   description: Op zoek naar een alternatief voor Momice? Vergelijk eventregistratie, integraties, check-in en support. Ontdek Lively voor zakelijke events.
   language: nl
-  lastmod: 2026-11-18T12:48:10.597Z
+  lastmod: 2026-11-26T16:13:42.984Z
   page_type: alternatief-momice
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6489
-  word_count: 836
-  main_headings: ['Op zoek naar een alternatief voor Momice?', 'Meer mogelijkheden voor jouw eventorganisatie', 'De kracht van Swoogo. De support van Lively.']
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 11778
+  word_count: 1400
+  main_headings: ['Op zoek naar een alternatief voor Momice?', 'Meer mogelijkheden voor jouw eventorganisatie', 'Wat gebruikers beoordelen']
 
 - url: https://www.lively.nl/en/knowledge/event-platformscan
-  title: Gratis Event Platformscan | Breng je eventtools samen – Lively
-  description: Gebruik je verschillende eventtools die niet samenwerken? Ontdek met de gratis Event Platformscan welke tools je kunt samenbrengen en slim integreren.
+  title: Free Event Platformscan | Connect your event tools – Lively
+  description: Using event tools that do not work together? Discover which tools you could bring together and integrate with Lively's free Event Platformscan.
   language: en
-  lastmod: 2026-11-18T15:32:35.421Z
+  lastmod: 2026-11-28T07:50:36.975Z
   page_type: en
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 4729
-  word_count: 556
-  main_headings: ['Hoeveel eventtools heb jij écht nodig?', 'Breng je Event Tech Stack in kaart', 'Van losse tools naar één helder overzicht']
+  tags: ['event', 'app', 'software']
+  content_length: 4699
+  word_count: 590
+  main_headings: ['How many event tools do you really need?', 'Map your Event Tech Stack', 'From separate tools to one clear overview']
 
 - url: https://www.lively.nl/de/know-how/event-platformscan
   title: Gratis Event Platformscan | Breng je eventtools samen – Lively
   description: Gebruik je verschillende eventtools die niet samenwerken? Ontdek met de gratis Event Platformscan welke tools je kunt samenbrengen en slim integreren.
   language: de-DE
-  lastmod: 2026-11-18T15:32:35.421Z
+  lastmod: 2026-11-28T07:50:36.975Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 4831
   word_count: 539
   main_headings: ['Hoeveel eventtools heb jij écht nodig?', 'Breng je Event Tech Stack in kaart', 'Van losse tools naar één helder overzicht']
@@ -1020,375 +1020,496 @@ Data-Removal-Request: info@lively.nl
   title: Gratis Event Platformscan | Breng je eventtools samen – Lively
   description: Gebruik je verschillende eventtools die niet samenwerken? Ontdek met de gratis Event Platformscan welke tools je kunt samenbrengen en slim integreren.
   language: nl
-  lastmod: 2026-11-18T15:32:35.421Z
+  lastmod: 2026-11-28T07:50:36.975Z
   page_type: kennis
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 4737
   word_count: 555
   main_headings: ['Hoeveel eventtools heb jij écht nodig?', 'Breng je Event Tech Stack in kaart', 'Van losse tools naar één helder overzicht']
 
 - url: https://www.lively.nl/en/cases/a-seamless-registration-process-for-visionplanner-inspire
-  title: A seamless registration process for Visionplanner Inspire | Lively Case Study
-  description: Ontdek hoe Visionplanner succesvol gebruik maakte van Lively's event technologie voor Visionplanner Inspire. Bekijk de resultaten en oplossingen.
+  title: Visionplanner Inspire: registration & check-in | Lively
+  description: See how Lively improved Visionplanner Inspire with Swoogo registration, personal session schedules, reliable emails and on-site badge printing.
   language: en
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 6498
-  word_count: 857
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
+  content_length: 6476
+  word_count: 853
   main_headings: ['A seamless registration process for Visionplanner Inspire', 'Klant', 'Project']
 
 - url: https://www.lively.nl/cases/een-soepel-registratieproces-voor-visionplanner-inspire
   title: Een soepel registratieproces voor Visionplanner Inspire | Lively Case Study
   description: Ontdek hoe Visionplanner succesvol gebruik maakte van Lively's event technologie voor Visionplanner Inspire. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 6948
   word_count: 946
   main_headings: ['Een soepel registratieproces voor Visionplanner Inspire', 'Klant', 'Project']
 
 - url: https://www.lively.nl/de/cases/reibungsloser-registrierungsprozess-visionplanner-inspire
-  title: Ein reibungsloser Registrierungsprozess für Visionplanner Inspire | Lively Case Study
-  description: Ontdek hoe Visionplanner succesvol gebruik maakte van Lively's event technologie voor Visionsplaner Inspire. Bekijk de resultaten en oplossingen.
+  title: Visionplanner Inspire: Registrierung & Check-in | Lively
+  description: So verbesserte Lively Visionplanner Inspire mit Swoogo-Registrierung, persönlichen Session-Plänen, zuverlässigen E-Mails und Badge-Druck vor Ort.
   language: de-DE
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 7380
-  word_count: 897
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 7351
+  word_count: 894
   main_headings: ['Ein reibungsloser Registrierungsprozess für Visionplanner Inspire', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/ai-labs-universiteit-utrecht
   title: Beyond Technology - UU | Lively Case Study
   description: Ontdek hoe Utrecht University succesvol gebruik maakte van Lively's event technologie voor Utrecht AI Event 2026. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-06-10T14:56:25.489Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 4375
   word_count: 518
   main_headings: ['Beyond Technology - UU', 'Klant', 'Project']
 
-- url: https://www.lively.nl/en/cases/b-corp-summit
-  title: B-Corp Summit | Lively Case Study
-  description: Ontdek hoe B Corp succesvol gebruik maakte van Lively's event technologie voor B-Corp Summit. Bekijk de resultaten en oplossingen.
+- url: https://www.lively.nl/en/cases/utrecht-ai-event-registration-badge-printing
+  title: Utrecht AI Event: registration & badge printing | Lively
+  description: See how Lively supported Utrecht University's sold-out AI Event with registration, an event website and on-site badge printing for 800+ attendees.
   language: en
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 3216
-  word_count: 388
-  main_headings: ['B-Corp Summit', 'Klant', 'Project']
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4207
+  word_count: 519
+  main_headings: ['Utrecht AI Event: registration and on-site badge printing', 'Klant', 'Project']
 
-- url: https://www.lively.nl/de/cases/b-corp-summit
-  title: B-Corp-Summit | Lively Case Study
-  description: Ontdek hoe B Corp succesvol gebruik maakte van Lively's event technologie voor B-Corp-Summit. Bekijk de resultaten en oplossingen.
+- url: https://www.lively.nl/de/cases/utrecht-ai-event-registrierung-badge-druck
+  title: Utrecht AI Event: Registrierung & Badge-Druck | Lively
+  description: So unterstützte Lively das ausverkaufte AI Event der Universität Utrecht mit Registrierung, Event-Website und Badge-Druck für über 800 Teilnehmende.
   language: de-DE
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 3708
-  word_count: 386
-  main_headings: ['B-Corp-Summit', 'Kunde', 'Projekt']
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4694
+  word_count: 494
+  main_headings: ['Utrecht AI Event: Registrierung und Badge-Druck vor Ort', 'Kunde', 'Projekt']
+
+- url: https://www.lively.nl/en/cases/b-corp-summit
+  title: B-Corp Summit: registration & event platform | Lively
+  description: For the B-Corp Summit, Lively connected the event website, registration, app, networking and live interaction, with technical support on site.
+  language: en
+  lastmod: 2026-11-28T06:12:14.228Z
+  page_type: en
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 3236
+  word_count: 390
+  main_headings: ['B-Corp Summit', 'Klant', 'Project']
 
 - url: https://www.lively.nl/cases/b-corp-summit
   title: B-Corp Summit | Lively Case Study
   description: Ontdek hoe B Corp succesvol gebruik maakte van Lively's event technologie voor B-Corp Summit. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 3339
   word_count: 400
   main_headings: ['B-Corp Summit', 'Klant', 'Project']
+
+- url: https://www.lively.nl/de/cases/b-corp-summit
+  title: B-Corp Summit: Registrierung & Eventplattform | Lively
+  description: Für den B-Corp Summit verband Lively Event-Website, Registrierung, App, Networking und Live-Interaktion mit technischer Begleitung vor Ort.
+  language: de-DE
+  lastmod: 2026-11-28T06:12:14.228Z
+  page_type: de
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 3729
+  word_count: 388
+  main_headings: ['B-Corp-Summit', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/bureau-informatiediensten-nederland-bidn
   title: Relatiedag Bureau Informatiediensten Nederland | Lively Case Study
   description: Ontdek hoe Bureau Informatiediensten Nederland succesvol gebruik maakte van Lively's event technologie voor Relatiedag 2026. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-04-14T08:30:21.193Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 5088
   word_count: 615
   main_headings: ['Relatiedag Bureau Informatiediensten Nederland', 'Klant', 'Project']
 
 - url: https://www.lively.nl/de/cases/bureau-informatiediensten-nederland-bidn
-  title: Relatiedag Bureau Informatiediensten Nederland | Lively Case Study
-  description: Ontdek hoe Bureau Informatiediensten Nederland succesvol gebruik maakte van Lively's event technologie voor Relatiedag 2026. Bekijk de resultaten en oplossingen.
+  title: BIDN: Eventregistrierung & Badge-Druck vor Ort | Lively
+  description: Lively vereinfachte Registrierung, Teilnehmerkommunikation und Badge-Druck beim BIDN-Netzwerktag und begleitete die technische Umsetzung vor Ort.
   language: de-DE
-  lastmod: 2026-04-14T08:30:21.193Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: de
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 5204
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
+  content_length: 5193
   word_count: 599
   main_headings: ['Relatiedag Bureau Informatiediensten Nederland', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/en/cases/bureau-informatiediensten-nederland-bidn
-  title: Relatiedag Bureau Informatiediensten Nederland | Lively Case Study
-  description: Ontdek hoe Bureau Informatiediensten Nederland succesvol gebruik maakte van Lively's event technologie voor Relatiedag 2026. Bekijk de resultaten en oplossingen.
+  title: BIDN: event registration & on-site badge printing | Lively
+  description: Lively streamlined registration, attendee communication and on-site badge printing for BIDN's relationship day, with technical support on location.
   language: en
-  lastmod: 2026-04-14T08:30:21.193Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 5050
-  word_count: 617
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
+  content_length: 5042
+  word_count: 618
   main_headings: ['Relatiedag Bureau Informatiediensten Nederland', 'Klant', 'Project']
 
 - url: https://www.lively.nl/cases/casestudie-overheid360-pino
   title: Flexibiliteit en groei voor PINO | Lively Case Study
   description: Ontdek hoe PINO succesvol gebruik maakte van Lively's event technologie voor Overheid 360˚ Congres. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-01-22T09:19:08.212Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 5641
   word_count: 707
   main_headings: ['Flexibiliteit en groei voor PINO', 'Klant', 'Project']
 
-- url: https://www.lively.nl/en/cases/casestudie-overheid360-pino
-  title: Flexibility and growth for Overheid360˚ Congress / PINO | Lively Case Study
-  description: Ontdek hoe  succesvol gebruik maakte van Lively's event technologie voor Overheid360˚ Congress. Bekijk de resultaten en oplossingen.
+- url: https://www.lively.nl/en/cases/overheid360-congress-pino
+  title: PINO / Overheid360: flexible event registration | Lively
+  description: See how PINO uses Swoogo with Lively for flexible registration, reusable templates, integrations and on-site support at the Overheid360 Congress.
   language: en
-  lastmod: 2026-01-22T09:19:08.212Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5552
-  word_count: 749
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5533
+  word_count: 745
   main_headings: ['Flexibility and growth for Overheid360˚ Congress / PINO', 'Klant', 'Project']
 
-- url: https://www.lively.nl/de/cases/casestudy-overheid360-pino
-  title: Flexibilität und Reduktion von Wartezeiten für PINO | Lively Case Study
-  description: Ontdek hoe PINO succesvol gebruik maakte van Lively's event technologie voor 360°-Kongress der Regierung. Bekijk de resultaten en oplossingen.
+- url: https://www.lively.nl/de/cases/overheid360-kongress-pino
+  title: PINO / Overheid360: Flexible Eventregistrierung | Lively
+  description: So nutzt PINO Swoogo mit Lively für flexible Registrierung, wiederverwendbare Vorlagen, Integrationen und Vor-Ort-Support beim Overheid360-Kongress.
   language: de-DE
-  lastmod: 2026-01-22T09:19:08.212Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5946
-  word_count: 671
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5931
+  word_count: 667
   main_headings: ['Flexibilität und Reduktion von Wartezeiten für PINO', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/channable-impact-cube-registratie-streaming-kijkersdata
   title: Channable The IMPACT Cube: registratie, streaming en kijkersdata in één eventflow | Lively Case Study
   description: Ontdek hoe Channable succesvol gebruik maakte van Lively's event technologie voor Impact Cube. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-11-12T11:18:18.884Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 4450
   word_count: 527
   main_headings: ['Channable The IMPACT Cube: registratie, streaming en kijkersdata in één eventflow', 'Klant', 'Project']
+
+- url: https://www.lively.nl/en/cases/channable-impact-cube-registration-streaming-viewer-data
+  title: Channable IMPACT Cube: online event technology | Lively
+  description: For Channable's IMPACT Cube, Lively connected registration, a branded streaming platform and viewer data to support marketing follow-up.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4304
+  word_count: 535
+  main_headings: ['Channable The IMPACT Cube: registration, streaming and viewer data in one event journey', 'Klant', 'Project']
+
+- url: https://www.lively.nl/de/cases/channable-impact-cube-registrierung-streaming-zuschauerdaten
+  title: Channable IMPACT Cube: Technik für Online-Events | Lively
+  description: Für Channables IMPACT Cube verband Lively Registrierung, eine Streaming-Plattform im Markendesign und Zuschauerdaten für die Nachbereitung.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4753
+  word_count: 485
+  main_headings: ['Channable The IMPACT Cube: Registrierung, Streaming und Zuschauerdaten in einem Eventprozess', 'Kunde', 'Projekt']
+
+- url: https://www.lively.nl/en/cases/crossroads-from-131-to-242-meetings
+  title: Crossroads: 85% more accepted meetings | Lively
+  description: Crossroads grew from 131 to 242 accepted meetings. Discover how Lively connected registration, an event app and AI Meeting Roulette.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4929
+  word_count: 632
+  main_headings: ['From 131 to 242 meetings: how networking became measurable at Crossroads', 'Klant', 'Project']
+
+- url: https://www.lively.nl/de/cases/crossroads-von-131-auf-242-meetings
+  title: Crossroads: 85 % mehr akzeptierte Meetings | Lively
+  description: Crossroads steigerte die akzeptierten Meetings von 131 auf 242. Erfahren Sie, wie Lively Registrierung, Event-App und AI Meeting Roulette verband.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5337
+  word_count: 591
+  main_headings: ['Von 131 auf 242 Meetings: So wurde Networking bei Crossroads messbar', 'Kunde', 'Projekt']
+
+- url: https://www.lively.nl/cases/deloitte-next-registratie-event-app-check-in
+  title: Registratie, event app en check-in als één eventflow | Lively Case Study
+  description: Ontdek hoe Deloitte succesvol gebruik maakte van Lively's event technologie voor Deloitte NEXT. Bekijk de resultaten en oplossingen.
+  language: nl
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: cases
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
+  content_length: 4712
+  word_count: 566
+  main_headings: ['Registratie, event app en check-in als één eventflow', 'Klant', 'Project']
+
+- url: https://www.lively.nl/en/cases/deloitte-next-registration-event-app-check-in
+  title: Deloitte NEXT: registration, app & check-in | Lively
+  description: See how Lively connected registration, session selection, the event app and on-site badge printing for around 500 attendees at Deloitte NEXT.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4524
+  word_count: 567
+  main_headings: ['Registration, event app and check-in in one connected event journey', 'Klant', 'Project']
+
+- url: https://www.lively.nl/de/cases/deloitte-next-registrierung-event-app-check-in
+  title: Deloitte NEXT: Registrierung, App & Check-in | Lively
+  description: So vernetzte Lively Registrierung, Session-Auswahl, Event-App und Badge-Druck für rund 500 Teilnehmende bei Deloitte NEXT.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4965
+  word_count: 526
+  main_headings: ['Registrierung, Event-App und Check-in als durchgängige Teilnehmerreise', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/event-tech-setup-voor-worldpride-conference
   title: Eén event tech setup voor 1.800+ registraties en 275 sprekers tijdens WorldPride Conference | Lively Case Study
   description: Ontdek hoe Pride Amsterdam succesvol gebruik maakte van Lively's event technologie voor WorldPride Conference. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-09-07T10:57:41.015Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 9175
   word_count: 1112
   main_headings: ['Eén event tech setup voor 1.800+ registraties en 275 sprekers tijdens WorldPride Conference', 'Klant', 'Project']
 
-- url: https://www.lively.nl/en/cases/event-tech-setup-voor-worldpride-conference
-  title: Eén event tech setup voor 1.800+ registraties en 273 sprekers tijdens WorldPride Conference | Lively Case Study
-  description: Ontdek hoe  succesvol gebruik maakte van Lively's event technologie voor . Bekijk de resultaten en oplossingen.
+- url: https://www.lively.nl/en/cases/worldpride-conference-event-technology
+  title: WorldPride Conference: integrated event tech | Lively
+  description: One event technology setup for 1,800+ registrations and 275 speakers: discover Lively's approach to registration, programme management and check-in.
   language: en
-  lastmod: 2026-09-07T10:57:41.015Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: en
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 9166
-  word_count: 1124
-  main_headings: ['Eén event tech setup voor 1.800+ registraties en 273 sprekers tijdens WorldPride Conference', 'Klant', 'Project']
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 8684
+  word_count: 1131
+  main_headings: ['One event technology setup for 1,800+ registrations and 275 speakers at WorldPride Conference', 'Klant', 'Project']
 
-- url: https://www.lively.nl/de/cases/event-tech-setup-voor-worldpride-conference
-  title: Eén event tech setup voor 1.800+ registraties en 273 sprekers tijdens WorldPride Conference | Lively Case Study
-  description: Ontdek hoe  succesvol gebruik maakte van Lively's event technologie voor . Bekijk de resultaten en oplossingen.
+- url: https://www.lively.nl/de/cases/worldpride-conference-eventtechnik
+  title: WorldPride Conference: Vernetzte Eventtechnik | Lively
+  description: Eine technische Lösung für über 1.800 Registrierungen und 275 Vortragende: So verband Lively Anmeldung, Programmverwaltung und Check-in.
   language: de-DE
-  lastmod: 2026-09-07T10:57:41.015Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: de
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 9320
-  word_count: 1106
-  main_headings: ['Eén event tech setup voor 1.800+ registraties en 273 sprekers tijdens WorldPride Conference', 'Kunde', 'Projekt']
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 9831
+  word_count: 1065
+  main_headings: ['Eine Event-Tech-Lösung für über 1.800 Registrierungen und 275 Vortragende bei der WorldPride Conference', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/en/cases/future-proof-software-for-20-events-per-year-from-fhi
-  title: Future-proof software for 20 events per year from FHI | Lively Case Study
-  description: Ontdek hoe FHI succesvol gebruik maakte van Lively's event technologie voor 20 events per year. Bekijk de resultaten en oplossingen.
+  title: FHI: one event platform for 20 events a year | Lively
+  description: See how FHI and Lively connected registration, communication and matchmaking in a reusable event platform for 20 events and congresses a year.
   language: en
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 6963
-  word_count: 1006
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 6943
+  word_count: 1004
   main_headings: ['Future-proof software for 20 events per year from FHI', 'Klant', 'Project']
 
 - url: https://www.lively.nl/cases/toekomstbestendige-software-voor-20-events-per-jaar-van-fhi
   title: Toekomstbestendige software voor 20 events per jaar van FHI | Lively Case Study
   description: Ontdek hoe FHI succesvol gebruik maakte van Lively's event technologie voor 20 events per jaar. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 7369
   word_count: 1012
   main_headings: ['Toekomstbestendige software voor 20 events per jaar van FHI', 'Klant', 'Project']
 
 - url: https://www.lively.nl/de/cases/zukunftssichere-software-fuer-20-events-pro-jahr
-  title: Zukunftssichere Software für 20 Veranstaltungen pro Jahr von FHI | Lively Case Study
-  description: Ontdek hoe FHI succesvol gebruik maakte van Lively's event technologie voor 20 Veranstaltungen pro Jahr. Bekijk de resultaten en oplossingen.
+  title: FHI: Eine Eventplattform für 20 Events im Jahr | Lively
+  description: So verbanden FHI und Lively Registrierung, Kommunikation und Matchmaking auf einer wiederverwendbaren Plattform für 20 Veranstaltungen im Jahr.
   language: de-DE
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 7932
-  word_count: 977
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 7903
+  word_count: 974
   main_headings: ['Zukunftssichere Software für 20 Veranstaltungen pro Jahr von FHI', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/integratie-en-on-site-ondersteuning-tijdens-ivbm-2024
   title: Integratie en on-site ondersteuning tijdens IVBM 2024 | Lively Case Study
   description: Ontdek hoe Amsterdam UMC succesvol gebruik maakte van Lively's event technologie voor International Vascular Biology Meeting 2024. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 6617
   word_count: 889
   main_headings: ['Integratie en on-site ondersteuning tijdens IVBM 2024', 'Klant', 'Project']
 
 - url: https://www.lively.nl/en/cases/integration-and-on-site-support-during-ivbm-2024
-  title: Integration and On-Site Support During IVBM 2024 | Lively Case Study
-  description: Ontdek hoe Amsterdam UMC succesvol gebruik maakte van Lively's event technologie voor International Vascular Biology Meeting 2024. Bekijk de resultaten en oplossingen.
+  title: IVBM 2024: registration integration & check-in | Lively
+  description: For IVBM 2024, Lively integrated registration with on-site check-in, badge printing and an event app for more than 1,000 registrations.
   language: en
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5403
-  word_count: 673
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5390
+  word_count: 670
   main_headings: ['Integration and On-Site Support During IVBM 2024', 'Klant', 'Project']
 
-- url: https://www.lively.nl/de/cases/integration-on-site-suppport-fuer-ivbm-2024
-  title: Integration und On-Site-Support für die IVBM 2024 | Lively Case Study
-  description: Ontdek hoe Amsterdam UMC succesvol gebruik maakte van Lively's event technologie voor Internationales Treffen zur vaskulären Biologie 2024. Bekijk de resultaten en oplossingen.
+- url: https://www.lively.nl/de/cases/integration-on-site-support-fuer-ivbm-2024
+  title: IVBM 2024: Registrierungsintegration & Check-in | Lively
+  description: Für IVBM 2024 verband Lively die Registrierung mit Check-in, Badge-Druck und Event-App für eine Veranstaltung mit über 1.000 Anmeldungen.
   language: de-DE
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:17:51.560Z
   page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 7030
-  word_count: 859
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 7017
+  word_count: 855
   main_headings: ['Integration und On-Site-Support für die IVBM 2024', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/en/cases/internal-roadshow
-  title: Internal Roadshow | Lively Case Study
-  description: Ontdek hoe AON succesvol gebruik maakte van Lively's event technologie voor Internal Roadshow. Bekijk de resultaten en oplossingen.
+  title: Aon: live interaction during an internal roadshow | Lively
+  description: Lively made Aon's internal roadshow interactive with live polls, word clouds and anonymous questions, supported on site at seven locations.
   language: en
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 2718
-  word_count: 311
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 2739
+  word_count: 314
   main_headings: ['Internal Roadshow', 'Klant', 'Project']
 
 - url: https://www.lively.nl/cases/interne-roadshow
   title: Interne Roadshow | Lively Case Study
   description: Ontdek hoe AON succesvol gebruik maakte van Lively's event technologie voor Interne Roadshow. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 2781
   word_count: 315
   main_headings: ['Interne Roadshow', 'Klant', 'Project']
 
 - url: https://www.lively.nl/de/cases/interne-roadshow
-  title: Interne Roadshow | Lively Case Study
-  description: Ontdek hoe AON succesvol gebruik maakte van Lively's event technologie voor Interne Roadshow. Bekijk de resultaten en oplossingen.
+  title: Aon: Live-Interaktion bei der internen Roadshow | Lively
+  description: Lively gestaltete Aons interne Roadshow interaktiv mit Live-Abstimmungen, Wortwolken und anonymen Fragen sowie Vor-Ort-Begleitung an sieben Standorten.
   language: de-DE
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 2977
-  word_count: 297
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 2997
+  word_count: 299
   main_headings: ['Interne Roadshow', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/itc-dia-2024
   title: ​ITC DIA 2024 | Lively Case Study
   description: Ontdek hoe Insure Tech Connect Digital Insurance Agenda succesvol gebruik maakte van Lively's event technologie voor ITC DIA Amsterdam. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2025-10-22T12:10:51.489Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 5611
   word_count: 709
   main_headings: ['\u200bITC DIA 2024', 'Klant', 'Project']
 
-- url: https://www.lively.nl/de/cases/itc-dia-2024
-  title: ITC-TAG 2024 | Lively Case Study
-  description: Ontdek hoe Insure Tech Connect Digital Insurance Agenda succesvol gebruik maakte van Lively's event technologie voor ITC DIA Amsterdam. Bekijk de resultaten en oplossingen.
-  language: de-DE
-  lastmod: 2025-10-22T12:10:51.489Z
-  page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5928
-  word_count: 679
-  main_headings: ['ITC-TAG 2024', 'Kunde', 'Projekt']
-
 - url: https://www.lively.nl/en/cases/itc-dia-2024
-  title: ITC DIA 2024 | Lively Case Study
-  description: Ontdek hoe Insure Tech Connect Digital Insurance Agenda succesvol gebruik maakte van Lively's event technologie voor ITC DIA 2024. Bekijk de resultaten en oplossingen.
+  title: ITC DIA 2024: event app & on-site check-in | Lively
+  description: Discover how Lively supported ITC DIA 2024 with an event app, networking, on-site badge printing and portals for partners and exhibitors.
   language: en
-  lastmod: 2025-10-22T12:10:51.489Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5251
-  word_count: 697
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5270
+  word_count: 700
   main_headings: ['ITC DIA 2024', 'Klant', 'Project']
+
+- url: https://www.lively.nl/de/cases/itc-dia-2024
+  title: ITC DIA 2024: Event-App & Check-in vor Ort | Lively
+  description: Erfahren Sie, wie Lively ITC DIA 2024 mit Event-App, Networking, Badge-Druck vor Ort sowie Portalen für Partner und Aussteller unterstützte.
+  language: de-DE
+  lastmod: 2026-11-28T06:12:14.228Z
+  page_type: de
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5947
+  word_count: 683
+  main_headings: ['ITC-TAG 2024', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/maastricht-university
   title: Maastricht University | Lively Case Study
   description: Ontdek hoe Maastricht University succesvol gebruik maakte van Lively's event technologie voor Open dagen en andere events. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 5474
   word_count: 681
   main_headings: ['Maastricht University', 'Klant', 'Project']
 
 - url: https://www.lively.nl/en/cases/maastricht-university
-  title: Maastricht University | Lively Case Study
-  description: Ontdek hoe Maastricht University succesvol gebruik maakte van Lively's event technologie voor Open days and other events. Bekijk de resultaten en oplossingen.
+  title: Maastricht University: open day registration | Lively
+  description: Discover how Lively supports Maastricht University's open days with event websites, registration, session selection and attendee communication.
   language: en
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5088
-  word_count: 661
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5100
+  word_count: 662
   main_headings: ['Maastricht University', 'Klant', 'Project']
 
 - url: https://www.lively.nl/de/cases/maastricht-university
-  title: Universität Maastricht | Lively Case Study
-  description: Ontdek hoe Maastricht University succesvol gebruik maakte van Lively's event technologie voor Tage der offenen Tür und andere Veranstaltungen. Bekijk de resultaten en oplossingen.
+  title: Universität Maastricht: Anmeldung zum Hochschultag | Lively
+  description: So unterstützt Lively die Hochschultage der Universität Maastricht mit Event-Websites, Registrierung, Session-Auswahl und Teilnehmerkommunikation.
   language: de-DE
-  lastmod: 2025-10-20T12:07:21.499Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5991
-  word_count: 682
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 6008
+  word_count: 683
   main_headings: ['Universität Maastricht', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/rvo-eventregistratie-schaalbaar-swoogo
   title: Zo maakt RVO eventregistratie schaalbaar met Swoogo | Lively Case Study
   description: Ontdek hoe RVO succesvol gebruik maakte van Lively's event technologie voor Alle events. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-11-20T13:38:25.168Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 4938
   word_count: 571
   main_headings: ['Zo maakt RVO eventregistratie schaalbaar met Swoogo', 'Klant', 'Project']
+
+- url: https://www.lively.nl/en/cases/rvo-scalable-event-registration-swoogo
+  title: RVO: scalable event registration with Swoogo | Lively
+  description: Discover how RVO uses Swoogo templates, training and support from Lively to manage event registration independently across a large team.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4757
+  word_count: 583
+  main_headings: ['How RVO scales event registration with Swoogo', 'Klant', 'Project']
+
+- url: https://www.lively.nl/de/cases/rvo-skalierbare-eventregistrierung-swoogo
+  title: RVO: Skalierbare Eventregistrierung mit Swoogo | Lively
+  description: Erfahren Sie, wie RVO mit Swoogo-Vorlagen, Schulungen und Lively-Support die Eventregistrierung im großen Team eigenständig organisiert.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 5300
+  word_count: 552
+  main_headings: ['So skaliert RVO die Eventregistrierung mit Swoogo', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/cases/sanquin
   title: Een toekomstbestendig systeem voor Sanquin Health Solutions | Lively Case Study
@@ -1396,64 +1517,56 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-10T14:56:25.489Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 4943
   word_count: 595
   main_headings: ['Een toekomstbestendig systeem voor Sanquin Health Solutions', 'Klant', 'Project']
 
 - url: https://www.lively.nl/en/cases/sanquin
-  title: A future-proof system for Sanquin Health Solutions | Lively Case Study
-  description: Ontdek hoe Health & Innovation District Amsterdam succesvol gebruik maakte van Lively's event technologie voor Implementation of all events. Bekijk de resultaten en oplossingen.
-  language: en
+  language: nl
   lastmod: 2026-06-10T14:56:25.489Z
-  page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 4727
-  word_count: 601
-  main_headings: ['A future-proof system for Sanquin Health Solutions', 'Klant', 'Project']
+  page_type: unknown
+  content_length: 0
+  word_count: 0
 
 - url: https://www.lively.nl/de/cases/sanquin
-  title: Ein zukunftssicheres System für Sanquin Health Solutions | Lively Case Study
-  description: Ontdek hoe Health & Innovation District Amsterdam succesvol gebruik maakte van Lively's event technologie voor Durchführung aller Veranstaltungen. Bekijk de resultaten en oplossingen.
-  language: de-DE
+  language: nl
   lastmod: 2026-06-10T14:56:25.489Z
-  page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5154
-  word_count: 555
-  main_headings: ['Ein zukunftssicheres System für Sanquin Health Solutions', 'Kunde', 'Projekt']
+  page_type: unknown
+  content_length: 0
+  word_count: 0
 
 - url: https://www.lively.nl/cases/signify-summit-2025
   title: Signify Partner Summit 2025 | Lively Case Study
   description: Ontdek hoe Signify succesvol gebruik maakte van Lively's event technologie voor Signify Partner Summit 2025. Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-02-25T12:46:44.738Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 4961
   word_count: 617
   main_headings: ['Signify Partner Summit 2025', 'Klant', 'Project']
 
 - url: https://www.lively.nl/de/cases/signify-summit-2025
-  title: Signify Partner Summit 2025 | Lively Case Study
-  description: Ontdek hoe Signify succesvol gebruik maakte van Lively's event technologie voor Signify Partner Summit 2025. Bekijk de resultaten en oplossingen.
+  title: Signify Partner Summit: Event-App & Matchmaking | Lively
+  description: So unterstützte Lively den Signify Partner Summit mit Registrierung, Event-App, KI-Matchmaking, Lead-Scanning und Badge-Druck vor Ort.
   language: de-DE
-  lastmod: 2026-02-25T12:46:44.738Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: de
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 5077
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
+  content_length: 5086
   word_count: 601
   main_headings: ['Signify Partner Summit 2025', 'Kunde', 'Projekt']
 
 - url: https://www.lively.nl/en/cases/signify-summit-2025
-  title: Signify Partner Summit 2025 | Lively Case Study
-  description: Ontdek hoe Signify succesvol gebruik maakte van Lively's event technologie voor Signify Partner Summit 2025. Bekijk de resultaten en oplossingen.
+  title: Signify Partner Summit: event app & matchmaking | Lively
+  description: Discover how Lively supported Signify's Partner Summit with registration, an event app, AI matchmaking, lead scanning and on-site badge printing.
   language: en
-  lastmod: 2026-02-25T12:46:44.738Z
+  lastmod: 2026-11-28T06:12:14.228Z
   page_type: en
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 4923
-  word_count: 619
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
+  content_length: 4932
+  word_count: 620
   main_headings: ['Signify Partner Summit 2025', 'Klant', 'Project']
 
 - url: https://www.lively.nl/cases/sijthoff-media
@@ -1462,43 +1575,79 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-10T14:56:25.489Z
   page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
+  tags: ['software', 'cases', 'app', 'registratie', 'event']
   content_length: 4911
   word_count: 618
   main_headings: ['Sijthoff Media', 'Klant', 'Project']
 
 - url: https://www.lively.nl/en/cases/sijthoff-media
-  title: Sijthoff Media | Lively Case Study
-  description: Ontdek hoe Sijthoff Media succesvol gebruik maakte van Lively's event technologie voor Implementation of all events. Bekijk de resultaten en oplossingen.
-  language: en
+  language: nl
   lastmod: 2026-06-10T14:56:25.489Z
-  page_type: en
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 4651
-  word_count: 617
-  main_headings: ['Sijthoff Media', 'Klant', 'Project']
+  page_type: unknown
+  content_length: 0
+  word_count: 0
 
 - url: https://www.lively.nl/de/cases/sijthoff-media
-  title: Sijthoff Media | Lively Case Study
-  description: Ontdek hoe Sijthoff Media succesvol gebruik maakte van Lively's event technologie voor Durchführung aller Veranstaltungen. Bekijk de resultaten en oplossingen.
-  language: de-DE
-  lastmod: 2026-06-10T14:56:25.489Z
-  page_type: de
-  tags: ['software', 'cases', 'event', 'app']
-  content_length: 5253
-  word_count: 592
-  main_headings: ['Sijthoff Media', 'Kunde', 'Projekt']
-
-- url: https://www.lively.nl/cases/van-131-naar-242-meetings-crossroads
-  title: Van 131 naar 242 meetings: zo werd netwerken meetbaar bij Crossroads | Lively Case Study
-  description: Ontdek hoe ROM Utrecht succesvol gebruik maakte van Lively's event technologie voor Crossroads . Bekijk de resultaten en oplossingen.
   language: nl
-  lastmod: 2026-11-12T11:18:18.884Z
-  page_type: cases
-  tags: ['software', 'registratie', 'event', 'app', 'cases']
-  content_length: 5218
-  word_count: 659
-  main_headings: ['Van 131 naar 242 meetings: zo werd netwerken meetbaar bij Crossroads', 'Klant', 'Project']
+  lastmod: 2026-06-10T14:56:25.489Z
+  page_type: unknown
+  content_length: 0
+  word_count: 0
+
+- url: https://www.lively.nl/en/cases/transporeon-summit-2025
+  title: Transporeon Summit: event app & AI matchmaking | Lively
+  description: At Transporeon Summit 2025, Lively connected the event app, AI matchmaking and badge printing, supporting 500 one-to-one meetings within one hour.
+  language: en
+  lastmod: 2026-11-28T06:12:14.228Z
+  page_type: en
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4281
+  word_count: 533
+  main_headings: ['The future of logistics at Transporeon Summit 2025', 'Klant', 'Project']
+
+- url: https://www.lively.nl/de/cases/transporeon-summit-2025
+  title: Transporeon Summit: Event-App & KI-Matchmaking | Lively
+  description: Beim Transporeon Summit 2025 verband Lively Event-App, KI-Matchmaking und Badge-Druck. In einer Stunde fanden 500 Einzelgespräche statt.
+  language: de-DE
+  lastmod: 2026-11-28T06:12:14.228Z
+  page_type: de
+  tags: ['cases', 'event', 'app', 'software']
+  content_length: 4664
+  word_count: 492
+  main_headings: ['Die Zukunft der Logistik beim Transporeon Summit 2025', 'Kunde', 'Projekt']
+
+- url: https://www.lively.nl/de/blogs/10-haeufige-fehler-eventregistrierung
+  title: 10 häufige Fehler bei der Eventregistrierung
+  description: Vermeiden Sie typische Fehler bei der Eventregistrierung: von komplizierten Formularen über unklare Tickets bis zu fehlender mobiler Optimierung.
+  language: de-DE
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 12089
+  word_count: 1435
+  main_headings: ['10 häufige Fehler bei der Eventregistrierung', '1. Eine unnötig komplizierte Erstregistrierung', '2. Unklare Datenschutzinformationen und Lead-Weitergabe']
+
+- url: https://www.lively.nl/blogs/de-10-meest-gemaakte-fouten-in-eventregistratie-door-marketeers
+  title: De 10 meest gemaakte fouten in eventregistratie door marketeers
+  description: Bezoekers werven voor je event is één ding. Heb je ze overtuigd met inspirerende content, indrukwekkende sprekers en een relevante gastenlijst? Dan mag het niet misgaan bij de registratie. Een soep...
+  language: nl
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: blogs
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 12515
+  word_count: 1770
+  main_headings: ['De 10 meest gemaakte fouten in eventregistratie door marketeers', '1. Een onnodig complexe basisregistratie', '2. Onduidelijk privacybeleid & leadsharing']
+
+- url: https://www.lively.nl/en/blogs/the-10-most-common-mistakes-in-event-registration-by-marketers
+  title: The 10 most common mistakes in event registration by marketers
+  description: Attracting attendees to your event is one thing. Did you convince them with inspiring content, impressive speakers and a relevant guest list? Then things should not go wrong when registering. Smoot...
+  language: en
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 16755
+  word_count: 2454
+  main_headings: ['The 10 most common mistakes in event registration by marketers', '1. An unnecessarily complex basic registration', '2. Unclear privacy policy & lead sharing']
 
 - url: https://www.lively.nl/de/blogs/11-tijdbesparende-functionaliteiten-die-niet-mogen-ontbreken-in-je-eventsoftware-copy-5
   title: 11 tijdbesparende functionaliteiten die niet mogen ontbreken in je eventsoftware
@@ -1506,9 +1655,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 12555
-  word_count: 1788
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 13413
+  word_count: 1888
   main_headings: ['11 tijdbesparende functionaliteiten die niet mogen ontbreken in je eventsoftware', '1. Alle informatie centraal in één content hub', '2. Dupliceer templates en thema’s vanuit een bibliotheek']
 
 - url: https://www.lively.nl/blogs/11-tijdbesparende-functionaliteiten-die-niet-mogen-ontbreken-in-je-eventsoftware-copy-5
@@ -1517,7 +1666,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 13346
   word_count: 1928
   main_headings: ['11 tijdbesparende functionaliteiten die niet mogen ontbreken in je eventsoftware', '1. Alle informatie centraal in één content hub', '2. Dupliceer templates en thema’s vanuit een bibliotheek']
@@ -1528,20 +1677,19 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 16690
-  word_count: 2490
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 17700
+  word_count: 2628
   main_headings: ['11 time-saving features that should not be missing in your event software', '1. All information centrally in one content hub', '2. Duplicate templates and themes from a library']
 
 - url: https://www.lively.nl/de/blogs/5-gruende-warum-ihr-eventteam-keine-ordentlichen-fakten-hat
   title: 5 Gründe, warum Ihr Event-Team ständig hinterherhinkt (und sich zu recht beschwert)
-  description: Door: Louana Bellettini
   language: de-DE
   lastmod: 2025-12-30T09:48:57.849Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 6950
-  word_count: 815
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 7808
+  word_count: 915
   main_headings: ['5 Gründe, warum Ihr Event-Team ständig hinterherhinkt (und sich zu recht beschwert)', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
 
 - url: https://www.lively.nl/blogs/5-redenen-waarom-je-eventteam-zo-vaak-achter-de-feiten-aan-loopt-en-klaagt
@@ -1550,20 +1698,19 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-12-30T09:48:57.849Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 6545
   word_count: 893
   main_headings: ['5 redenen waarom je eventteam zo vaak achter de feiten aan loopt (en klaagt)', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/en/blogs/5-redenen-waarom-je-eventteam-zo-vaak-achter-de-feiten-aan-loopt-en-klaagt
   title: 5 reasons why your event team is often behind (and complains)
-  description: Door: Louana Bellettini
   language: en
   lastmod: 2025-12-30T09:48:57.849Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 10173
-  word_count: 1405
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 11183
+  word_count: 1543
   main_headings: ['5 reasons why your event team is often behind (and complains)', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/blogs/7-aandachtspunten-voor-een-schaalbare-eventaanpak
@@ -1572,20 +1719,20 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T19:36:58.957Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 5781
   word_count: 741
   main_headings: ['7 aandachtspunten voor een schaalbare eventaanpak', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/en/blogs/7-aandachtspunten-voor-een-schaalbare-eventaanpak
   title: 7 points of attention for a scalable event approach
-  description: Do you organize more than a few events per year? This checklist helps you discover whether your event approach is ready to scale up with less manual work, more structure, and better data.Door: Loua...
+  description: Do you organize more than a few events per year? This checklist helps you discover whether your event approach is ready to scale up with less manual work, more structure, and better data.
   language: en
   lastmod: 2025-10-20T19:36:58.957Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 9625
-  word_count: 1292
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10635
+  word_count: 1430
   main_headings: ['7 points of attention for a scalable event approach', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/de/blogs/7-punkte-fuer-skalierbare-events
@@ -1594,10 +1741,43 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T19:36:58.957Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 5532
-  word_count: 628
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 6390
+  word_count: 728
   main_headings: ['7 Punkte, die für einen skalierbaren Event-Ansatz wichtig sind', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
+
+- url: https://www.lively.nl/de/blogs/badge-druck-vor-ort-alles-fuer-ihr-event
+  title: Badge-Druck vor Ort: Alles für Ihr Event im Überblick
+  description: Farbdruck oder Thermobadge, Self-Check-in oder Empfangsteam? Entdecken Sie Drucker, Badge-Typen und Möglichkeiten für einen reibungslosen Eventempfang.
+  language: de-DE
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 11662
+  word_count: 1379
+  main_headings: ['Badge-Druck vor Ort: Alles für Ihr Event im Überblick', '1. Was ist Badge-Druck vor Ort?', '2. Warum verwenden wir weiterhin Badges?']
+
+- url: https://www.lively.nl/en/blogs/on-site-badge-printing-at-your-event-everything-you-need-to-know
+  title: On-site badge printing at your event: everything you need to know
+  description: On-site badge printing is very important role in the first impression of events. Whether you choose colorful prints that attract attention or simple labels, the options are extensive and the choice...
+  language: en
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 25403
+  word_count: 3818
+  main_headings: ['On-site badge printing at your event: everything you need to know', '1. What exactly is on-site badge printing?', '2. Why do we (still) use badges?']
+
+- url: https://www.lively.nl/blogs/on-site-badge-printing-op-je-event-alles-wat-je-moet-weten
+  title: On-site badge printing op je event: alles wat je moet weten
+  description: Het succes van elk evenement begint bij de eerste indruk die je maakt. On-site badge printing speelt daar een belangrijke rol in. Of je nu kiest voor kleurrijke prints die de aandacht trekken of ju...
+  language: nl
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: blogs
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 12510
+  word_count: 1782
+  main_headings: ['On-site badge printing op je event: alles wat je moet weten', '1. Wat is on-site badge printing eigenlijk?', '2. Waarom gebruiken we (nog) badges?']
 
 - url: https://www.lively.nl/blogs/checklist-werk-je-met-een-echte-event-tech-partner-of-een-software-ontwikkelaar
   title: Checklist: Werk je met een echte event tech partner, of een software ontwikkelaar?
@@ -1605,7 +1785,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 5252
   word_count: 708
   main_headings: ['Checklist: Werk je met een echte event tech partner, of een software ontwikkelaar?', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
@@ -1616,9 +1796,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 9054
-  word_count: 1228
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10064
+  word_count: 1366
   main_headings: ['Checklist: Are you working with a real event tech partner, or a software developer?', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/de/blogs/checkliste-arbeiten-mit-event-tech-partner-oder-software-entwickler
@@ -1627,43 +1807,10 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 4671
-  word_count: 541
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 5529
+  word_count: 641
   main_headings: ['Checkliste: Arbeiten Sie mit einem echten Event-Tech-Partner oder einem Softwareentwickler zusammen?', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
-
-- url: https://www.lively.nl/blogs/de-10-meest-gemaakte-fouten-in-eventregistratie-door-marketeers
-  title: De 10 meest gemaakte fouten in eventregistratie door marketeers
-  description: Bezoekers werven voor je event is één ding. Heb je ze overtuigd met inspirerende content, indrukwekkende sprekers en een relevante gastenlijst? Dan mag het niet misgaan bij de registratie. Een soep...
-  language: nl
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 12515
-  word_count: 1770
-  main_headings: ['De 10 meest gemaakte fouten in eventregistratie door marketeers', '1. Een onnodig complexe basisregistratie', '2. Onduidelijk privacybeleid & leadsharing']
-
-- url: https://www.lively.nl/de/blogs/de-10-meest-gemaakte-fouten-in-eventregistratie-door-marketeers
-  title: De 10 meest gemaakte fouten in eventregistratie door marketeers
-  description: Bezoekers werven voor je event is één ding. Heb je ze overtuigd met inspirerende content, indrukwekkende sprekers en een relevante gastenlijst? Dan mag het niet misgaan bij de registratie. Een soep...
-  language: de-DE
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 11724
-  word_count: 1630
-  main_headings: ['De 10 meest gemaakte fouten in eventregistratie door marketeers', '1. Een onnodig complexe basisregistratie', '2. Onduidelijk privacybeleid & leadsharing']
-
-- url: https://www.lively.nl/en/blogs/the-10-most-common-mistakes-in-event-registration-by-marketers
-  title: The 10 most common mistakes in event registration by marketers
-  description: Attracting attendees to your event is one thing. Did you convince them with inspiring content, impressive speakers and a relevant guest list? Then things should not go wrong when registering. Smoot...
-  language: en
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 15745
-  word_count: 2316
-  main_headings: ['The 10 most common mistakes in event registration by marketers', '1. An unnecessarily complex basic registration', '2. Unclear privacy policy & lead sharing']
 
 - url: https://www.lively.nl/de/blogs/de-event-tech-trends-van-2024-dit-staat-ons-te-wachten
   title: De event tech trends van 2024: dit staat ons te wachten
@@ -1671,9 +1818,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 11987
-  word_count: 1652
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 12845
+  word_count: 1752
   main_headings: ['De event tech trends van 2024: dit staat ons te wachten', '1. Event platformen worden steeds completer', '2. Hybride events winnen nóg meer terrein']
 
 - url: https://www.lively.nl/blogs/de-event-tech-trends-van-2024-dit-staat-ons-te-wachten
@@ -1682,7 +1829,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 12778
   word_count: 1792
   main_headings: ['De event tech trends van 2024: dit staat ons te wachten', '1. Event platformen worden steeds completer', '2. Hybride events winnen nóg meer terrein']
@@ -1693,9 +1840,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 16151
-  word_count: 2328
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 17161
+  word_count: 2466
   main_headings: ['The event tech trends of 2024: what awaits us', '1. Event platforms are becoming increasingly complete', '2. Hybrid events are gaining even more ground']
 
 - url: https://www.lively.nl/blogs/de-spotlight-op-lively-tech-agency
@@ -1704,31 +1851,29 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 3282
   word_count: 384
   main_headings: ['DE SPOTLIGHT OP | Lively Tech Agency', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/en/blogs/de-spotlight-op-lively-tech-agency
   title: DE SPOTLIGHT OP | Lively Tech Agency
-  description: Door: Event Inspiration
   language: en
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7045
-  word_count: 893
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8055
+  word_count: 1031
   main_headings: ['DE SPOTLIGHT OP | Lively Tech Agency', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/de/blogs/im-rampenlicht-lively-tech-agency
   title: IM RAMPENLICHT | Lively Tech Agency
-  description: Door: Inspiration für Veranstaltungen
   language: de-DE
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 2503
-  word_count: 243
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 3361
+  word_count: 343
   main_headings: ['IM RAMPENLICHT | Lively Tech Agency', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
 
 - url: https://www.lively.nl/blogs/de-toekomst-van-congresbadges-traditioneel-live-of-digitaal
@@ -1737,31 +1882,29 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-01-22T09:19:08.212Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 3317
   word_count: 385
   main_headings: ['De toekomst van congresbadges: traditioneel, live of digitaal?', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/en/blogs/de-toekomst-van-congresbadges-traditioneel-live-of-digitaal
   title: De toekomst van congresbadges: traditioneel, live of digitaal?
-  description: Door:
   language: en
   lastmod: 2026-01-22T09:19:08.212Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7080
-  word_count: 894
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8090
+  word_count: 1032
   main_headings: ['De toekomst van congresbadges: traditioneel, live of digitaal?', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/de/blogs/de-toekomst-van-congresbadges-traditioneel-live-of-digitaal
   title: De toekomst van congresbadges: traditioneel, live of digitaal?
-  description: Door:
   language: de-DE
   lastmod: 2026-01-22T09:19:08.212Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 2526
-  word_count: 245
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 3384
+  word_count: 345
   main_headings: ['De toekomst van congresbadges: traditioneel, live of digitaal?', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
 
 - url: https://www.lively.nl/en/blogs/digital-accessibility-for-everyone-smart-tips-for-digital-inclusion
@@ -1770,9 +1913,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 11665
-  word_count: 1603
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 12675
+  word_count: 1741
   main_headings: ['Digital accessibility for everyone: smart tips for digital inclusion', 'What can you expect in this blog?', '1. What is digital accessibility?']
 
 - url: https://www.lively.nl/blogs/digitale-toegankelijkheid-voor-iedereen-slimme-tips-voor-digitale-inclusie
@@ -1781,7 +1924,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 8331
   word_count: 1124
   main_headings: ['Digitale toegankelijkheid voor iedereen: slimme tips voor digitale inclusie', 'Wat kun je in deze blog verwachten?', '1. Wat is digitale toegankelijkheid?']
@@ -1792,10 +1935,43 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7540
-  word_count: 984
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8398
+  word_count: 1084
   main_headings: ['Digitale toegankelijkheid voor iedereen: slimme tips voor digitale inclusie', 'Wat kun je in deze blog verwachten?', '1. Wat is digitale toegankelijkheid?']
+
+- url: https://www.lively.nl/de/blogs/erfolgreiche-b2b-meetings-beim-event
+  title: Erfolgreiche B2B-Meetings bei Ihrem Event ermöglichen
+  description: Meetingtische, Messestände oder eine hybride Lösung? Entdecken Sie Vor- und Nachteile verschiedener Meetingbereiche für erfolgreiche B2B-Begegnungen.
+  language: de-DE
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8093
+  word_count: 955
+  main_headings: ['Erfolgreiche B2B-Meetings bei Ihrem Event ermöglichen', 'Verschiedene Konzepte für Meetingorte bei Events', 'Entscheidungshilfe für Meetingorte']
+
+- url: https://www.lively.nl/blogs/hoe-je-succesvolle-b2b-meetings-faciliteert-op-je-evenement
+  title: Hoe je succesvolle B2B Meetings faciliteert op je evenement
+  description: Wij hebben inmiddels ervaring met de organisatie van honderden evenementen en we merken dat de vraag; ‘Waar organiseren we de fysieke ontmoetingen/zakelijke meetings op ons evenement?’ niet zo simp...
+  language: nl
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: blogs
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 8512
+  word_count: 1192
+  main_headings: ['Hoe je succesvolle B2B Meetings faciliteert op je evenement', 'Hoe je succesvolle B2B Meetings faciliteert op je evenement', 'De verschillende inrichtingen voor event meeting locaties']
+
+- url: https://www.lively.nl/en/blogs/how-to-facilitate-successful-b2b-meetings-at-your-event
+  title: How to facilitate successful B2B Meetings at your event
+  description: We now have experience in organizing hundreds of events and we notice the question; “Where do we organize the physical meetings/business meetings at our event?” is not as simple as it sounds.
+  language: en
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 12778
+  word_count: 1788
+  main_headings: ['How to facilitate successful B2B Meetings at your event', 'How to facilitate successful B2B Meetings at your event', 'The various facilities for event meeting locations']
 
 - url: https://www.lively.nl/blogs/event-app-gebruik-boosten-tips
   title: 10 tips om het gebruik van je event app te boosten
@@ -1803,20 +1979,20 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 6842
   word_count: 929
   main_headings: ['10 tips om het gebruik van je event app te boosten', '10 tips om het gebruik van je event app te boosten', 'Meer Trends, ontwikkelingen en nieuws']
 
 - url: https://www.lively.nl/en/blogs/event-app-gebruik-boosten-tips
   title: 10 tips to boost the use of your event app
-  description: Learn how to increase the use of your event app with 10 strategies. Improve downloads, interaction, and engagement at every event with these smart tips.Door: Louana Bellettini
+  description: Learn how to increase the use of your event app with 10 strategies. Improve downloads, interaction, and engagement at every event with these smart tips.
   language: en
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 10417
-  word_count: 1452
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 11427
+  word_count: 1590
   main_headings: ['10 tips to boost the use of your event app', '10 tips to boost the use of your event app', 'More Trends, developments and news']
 
 - url: https://www.lively.nl/de/blogs/event-app-nutzung-verbessern
@@ -1825,10 +2001,65 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 6662
-  word_count: 819
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 7520
+  word_count: 919
   main_headings: ['10 Tipps, um die Nutzung Ihrer Event-App zu verbessern', '10 Tipps, um die Nutzung Ihrer Event-App zu verbessern', 'Meer Trends, ontwikkelingen en nieuws']
+
+- url: https://www.lively.nl/en/blogs/event-software-small-events-large-conferences
+  title: Choosing event software for small events and large conferences
+  description: Choose event software for small gatherings and large conferences. Compare formats, costs and integrations, and test Swoogo as your central event platform.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 18707
+  word_count: 2552
+  main_headings: ['Choosing event software for small events and large conferences', 'Short answer', 'Assess your entire event year']
+
+- url: https://www.lively.nl/de/blogs/eventsoftware-kleine-events-grosse-kongresse
+  title: Eventsoftware für kleine Events und große Kongresse wählen
+  description: Eventsoftware für kleine Treffen und große Kongresse wählen: Vergleichen Sie Formate, Kosten und Integrationen und testen Sie Swoogo als zentrale Basis.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 15493
+  word_count: 1756
+  main_headings: ['Eventsoftware für kleine Events und große Kongresse wählen', 'Kurzantwort', 'Betrachten Sie Ihr gesamtes Veranstaltungsjahr']
+
+- url: https://www.lively.nl/de/blogs/eventtechnik-standardisieren-events-individuell-gestalten
+  title: Eventtechnik standardisieren und Events individuell gestalten
+  description: Eine gemeinsame technische Basis und individuelle Events: So verbinden Sie Vorlagen, Integrationen, Rechte und Personalisierung am Beispiel von RVO.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10550
+  word_count: 1165
+  main_headings: ['Eventtechnik standardisieren und Events individuell gestalten', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
+
+- url: https://www.lively.nl/blogs/hoe-standaardiseer-je-event-tech-zonder-dat-events-op-elkaar-lijken
+  title: Hoe standaardiseer je event tech zonder dat events op elkaar lijken?
+  description: Hoe organiseer je een consistente event tech-basis voor meerdere teams, zonder dat ieder event hetzelfde wordt? Over templates, integraties, rechten, personalisatie en de praktijk bij RVO.Door:
+  language: nl
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: blogs
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 10584
+  word_count: 1375
+  main_headings: ['Hoe standaardiseer je event tech zonder dat events op elkaar lijken?', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
+
+- url: https://www.lively.nl/en/blogs/standardise-event-tech-without-identical-events
+  title: How do you standardise event tech without identical events?
+  description: Build a consistent event tech foundation across teams while keeping events distinct. Explore templates, integrations, permissions and RVO's approach.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 14686
+  word_count: 1959
+  main_headings: ['How do you standardise event tech without identical events?', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/blogs/eventtechnologie-in-2026-van-efficientie-naar-echte-impact
   title: Eventtechnologie in 2026 van efficiëntie naar echte impact
@@ -1836,75 +2067,73 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-01-22T09:19:08.212Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 3309
   word_count: 385
   main_headings: ['Eventtechnologie in 2026 van efficiëntie naar echte impact', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/en/blogs/eventtechnologie-in-2026-van-efficientie-naar-echte-impact
   title: Eventtechnologie in 2026 van efficiëntie naar echte impact
-  description: Door:
   language: en
   lastmod: 2026-01-22T09:19:08.212Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7072
-  word_count: 894
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8082
+  word_count: 1032
   main_headings: ['Eventtechnologie in 2026 van efficiëntie naar echte impact', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/de/blogs/eventtechnologie-in-2026-van-efficientie-naar-echte-impact
   title: Eventtechnologie in 2026 van efficiëntie naar echte impact
-  description: Door:
   language: de-DE
   lastmod: 2026-01-22T09:19:08.212Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 2518
-  word_count: 245
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 3376
+  word_count: 345
   main_headings: ['Eventtechnologie in 2026 van efficiëntie naar echte impact', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
 
 - url: https://www.lively.nl/en/blogs/everything-you-need-to-know-about-event-apps
   title: Everything you need to know about event apps
   description: Mobile event apps are essential for trade shows, conferences, company meetings, and more. Learn how, with the right features, you can increase engagement, optimize networking opportunities, and pro...
   language: en
-  lastmod: 2026-06-03T14:01:35.633Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: en
-  tags: ['software', 'about', 'blog', 'event', 'app']
-  content_length: 17029
-  word_count: 2420
+  tags: ['software', 'about', 'blog', 'app', 'event']
+  content_length: 18039
+  word_count: 2558
   main_headings: ['Everything you need to know about event apps', 'What can you expect in this blog?', '1. Why an event app?']
 
 - url: https://www.lively.nl/blogs/jouw-gids-voor-het-kiezen-van-de-juiste-event-app-per-type-event
   title: Kies de juiste event app voor jouw type evenement
   description: Mobile event apps zijn onmisbaar voor beurzen, conferenties, bedrijfsbijeenkomsten, en meer. Ontdek hoe je met de juiste functies de betrokkenheid verhoogt, netwerkmogelijkheden optimaliseert en du...
   language: nl
-  lastmod: 2026-06-03T14:01:35.633Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 14353
   word_count: 1970
   main_headings: ['Kies de juiste event app voor jouw type evenement', '1. Waarom een event app?', '2. Voordelen van mobile event apps op een rijtje']
 
-- url: https://www.lively.nl/de/blogs/jouw-gids-voor-het-kiezen-van-de-juiste-event-app-per-type-event
-  title: Kies de juiste event app voor jouw type evenement
-  description: Mobile event apps zijn onmisbaar voor beurzen, conferenties, bedrijfsbijeenkomsten, en meer. Ontdek hoe je met de juiste functies de betrokkenheid verhoogt, netwerkmogelijkheden optimaliseert en du...
+- url: https://www.lively.nl/de/blogs/passende-event-app-fuer-ihren-veranstaltungstyp
+  title: Die passende Event-App für Ihren Veranstaltungstyp wählen
+  description: Welche Event-App passt zu Messe, Kongress oder Firmenevent? Entdecken Sie relevante Funktionen, Networking, Personalisierung und praktische Auswahlkriterien.
   language: de-DE
-  lastmod: 2026-06-03T14:01:35.633Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 13562
-  word_count: 1830
-  main_headings: ['Kies de juiste event app voor jouw type evenement', '1. Waarom een event app?', '2. Voordelen van mobile event apps op een rijtje']
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 13161
+  word_count: 1482
+  main_headings: ['Die passende Event-App für Ihren Veranstaltungstyp wählen', '1. Warum eine Event-App?', '2. Vorteile mobiler Event-Apps im Überblick']
 
 - url: https://www.lively.nl/en/blogs/feature-flash-1-25
   title: Feature Flash - 1 '25
-  description: Learn how Grip, Pigeonhole and Swoogo enhance your event experience with smart new features.Door: Louana Bellettini
+  description: Learn how Grip, Pigeonhole and Swoogo enhance your event experience with smart new features.
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 10096
-  word_count: 1356
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 11106
+  word_count: 1494
   main_headings: ["Feature Flash - 1 '25", 'Contents', '1. Grip: Behaviour-based segmentation for messaging']
 
 - url: https://www.lively.nl/blogs/feature-flash-kwartaal-1-25
@@ -1913,20 +2142,20 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 6661
   word_count: 876
   main_headings: ["Feature Flash - kwartaal 1 '25", 'Inhoud', '1. Grip: Behaviour-based segmentation for messaging']
 
 - url: https://www.lively.nl/de/blogs/feature-flash-quartal-1-25
   title: Feature Flash — Quartal 1 '25
-  description: Erfahren Sie, wie Grip, Pigeonhole und Swoogo Ihr Veranstaltungserlebnis mit intelligenten neuen Funktionen verbessern.Door: Louana Bellettini
+  description: Erfahren Sie, wie Grip, Pigeonhole und Swoogo Ihr Veranstaltungserlebnis mit intelligenten neuen Funktionen verbessern.
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 6156
-  word_count: 714
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 7014
+  word_count: 814
   main_headings: ["Feature Flash — Quartal 1 '25", 'Inhalt', '1. Grip: Behaviour-based segmentation for messaging']
 
 - url: https://www.lively.nl/blogs/feature-flash-2-2025
@@ -1935,7 +2164,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:16:31.487Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 6014
   word_count: 762
   main_headings: ["Feature Flash: kwartaal 2 '25", 'Grip: Nieuwe Integratiemogelijkheden Widgets', 'Sessionboard: AI Evaluations voor Sessieselectie']
@@ -1946,9 +2175,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:16:31.487Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 5567
-  word_count: 624
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 6425
+  word_count: 724
   main_headings: ["Feature Flash: Quartal 2 '25", 'Grip: Neue Integrationsoptionen für Widgets', 'Sessionboard: KI-Evaluationen für die Sitzungsauswahl']
 
 - url: https://www.lively.nl/en/blogs/feature-flash-2-2025
@@ -1957,9 +2186,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:16:31.487Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 9700
-  word_count: 1319
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10710
+  word_count: 1457
   main_headings: ["Feature Flash: quarter 2 '25", 'Grip: New Widgets Integration Options', 'Sessionboard: AI Evaluations for Session Selection']
 
 - url: https://www.lively.nl/blogs/feature-flash-kwartaal-3
@@ -1968,7 +2197,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 7038
   word_count: 936
   main_headings: ['Feature Flash kwartaal 3', 'Wat kun je verwachten in deze blog?', '1. Swoogo: een frisse nieuwe look']
@@ -1979,9 +2208,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 6247
-  word_count: 796
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 7105
+  word_count: 896
   main_headings: ['Feature Flash kwartaal 3', 'Wat kun je verwachten in deze blog?', '1. Swoogo: een frisse nieuwe look']
 
 - url: https://www.lively.nl/en/blogs/feature-flash-quarter-3
@@ -1990,9 +2219,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 10416
-  word_count: 1428
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 11426
+  word_count: 1566
   main_headings: ['Feature Flash quarter 3', 'What to expect in this blog?', '1. Swoogo: a fresh new look']
 
 - url: https://www.lively.nl/en/blogs/feature-flash-kwartaal-3-25
@@ -2001,9 +2230,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 8457
-  word_count: 1112
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 9467
+  word_count: 1250
   main_headings: ["Feature Flash: Quarter 3 '25", 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/blogs/feature-flash-kwartaal-3-25
@@ -2012,7 +2241,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 4767
   word_count: 596
   main_headings: ["Feature Flash: kwartaal 3 '25", 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
@@ -2023,9 +2252,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 4493
-  word_count: 525
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 5351
+  word_count: 625
   main_headings: ['Feature Flash kwartaal 4', 'Wat te verwachten in deze blog?', '1. Grip: session attendee list']
 
 - url: https://www.lively.nl/blogs/feature-flash-kwartaal-4
@@ -2034,7 +2263,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 5284
   word_count: 665
   main_headings: ['Feature Flash kwartaal 4', 'Wat te verwachten in deze blog?', '1. Grip: session attendee list']
@@ -2045,10 +2274,43 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 8888
-  word_count: 1177
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 9898
+  word_count: 1315
   main_headings: ['Feature Flash quarter 4', 'What to expect in this blog?', '1. Grip: session attendee list']
+
+- url: https://www.lively.nl/en/blogs/from-no-show-management-to-attendance-management
+  title: From no-show management to attendance management
+  description: Look at engagement before the event instead of empty seats afterwards. Discover how to shift from no-show management to attendance management.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 12770
+  word_count: 1719
+  main_headings: ['From no-show management to attendance management', 'What is the difference between no-show management and attendance management?', 'Which signals tell you something about attendee engagement?']
+
+- url: https://www.lively.nl/blogs/van-no-show-management-naar-attendance-management
+  title: Van no-show management naar attendance management
+  description: Kijk vóór de eventdag naar betrokkenheid in plaats van pas naar de lege stoel. Zo verschuif je van no-show management naar attendance management.Door:
+  language: nl
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: blogs
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 8518
+  word_count: 1184
+  main_headings: ['Van no-show management naar attendance management', 'Wat is het verschil tussen no-show management en attendance management?', 'Welke signalen zeggen iets over de betrokkenheid van eventbezoekers?']
+
+- url: https://www.lively.nl/de/blogs/vom-no-show-management-zum-attendance-management
+  title: Vom No-Show-Management zum Attendance Management
+  description: Betrachten Sie Engagement vor dem Event statt leerer Stühle danach. So gelingt der Wechsel vom No-Show-Management zum Attendance Management.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8635
+  word_count: 988
+  main_headings: ['Vom No-Show-Management zum Attendance Management', 'Was unterscheidet No-Show-Management und Attendance Management?', 'Welche Signale geben Aufschluss über das Engagement von Eventbesuchern?']
 
 - url: https://www.lively.nl/blogs/help-waar-is-mijn-support-gebleven
   title: Help! Waar is mijn support gebleven?
@@ -2056,7 +2318,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T07:42:40.295Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 5597
   word_count: 764
   main_headings: ['Help! Waar is mijn support gebleven?', 'Help! Waar is mijn support gebleven?', '\u200d']
@@ -2067,9 +2329,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T07:42:40.295Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 9258
-  word_count: 1274
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10268
+  word_count: 1412
   main_headings: ['Help! Where did my support go?', 'Help! Where did my support go?', '\u200d']
 
 - url: https://www.lively.nl/de/blogs/hilfe-wo-ist-mein-support-geblieben
@@ -2078,9 +2340,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T07:42:40.295Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 5094
-  word_count: 619
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 5952
+  word_count: 719
   main_headings: ['Hilfe! Wo ist meine Unterstützung geblieben?', 'Hilfe! Wo ist mein Support geblieben?', '\u200d']
 
 - url: https://www.lively.nl/blogs/hoe-frankwatching-de-kracht-van-online-events-ontdekte
@@ -2089,7 +2351,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 10049
   word_count: 1519
   main_headings: ['Hoe Frankwatching de kracht van online events ontdekte.', 'Hoe Frankwatching de kracht van online events ontdekte.', 'Meer Trends, ontwikkelingen en nieuws']
@@ -2100,9 +2362,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 9258
-  word_count: 1379
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10116
+  word_count: 1479
   main_headings: ['Hoe Frankwatching de kracht van online events ontdekte.', 'Hoe Frankwatching de kracht van online events ontdekte.', 'Meer Trends, ontwikkelingen en nieuws']
 
 - url: https://www.lively.nl/en/blogs/how-frankwatching-discovered-the-power-of-online-events
@@ -2111,76 +2373,76 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 13653
-  word_count: 2017
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 14663
+  word_count: 2155
   main_headings: ['How Frankwatching discovered the power of online events', 'How Frankwatching discovered the power of online events', 'More Trends, developments and news']
-
-- url: https://www.lively.nl/blogs/hoe-je-succesvolle-b2b-meetings-faciliteert-op-je-evenement
-  title: Hoe je succesvolle B2B Meetings faciliteert op je evenement
-  description: Wij hebben inmiddels ervaring met de organisatie van honderden evenementen en we merken dat de vraag; ‘Waar organiseren we de fysieke ontmoetingen/zakelijke meetings op ons evenement?’ niet zo simp...
-  language: nl
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 8512
-  word_count: 1192
-  main_headings: ['Hoe je succesvolle B2B Meetings faciliteert op je evenement', 'Hoe je succesvolle B2B Meetings faciliteert op je evenement', 'De verschillende inrichtingen voor event meeting locaties']
-
-- url: https://www.lively.nl/de/blogs/hoe-je-succesvolle-b2b-meetings-faciliteert-op-je-evenement
-  title: Hoe je succesvolle B2B Meetings faciliteert op je evenement
-  description: Wij hebben inmiddels ervaring met de organisatie van honderden evenementen en we merken dat de vraag; ‘Waar organiseren we de fysieke ontmoetingen/zakelijke meetings op ons evenement?’ niet zo simp...
-  language: de-DE
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7721
-  word_count: 1052
-  main_headings: ['Hoe je succesvolle B2B Meetings faciliteert op je evenement', 'Hoe je succesvolle B2B Meetings faciliteert op je evenement', 'De verschillende inrichtingen voor event meeting locaties']
-
-- url: https://www.lively.nl/en/blogs/how-to-facilitate-successful-b2b-meetings-at-your-event
-  title: How to facilitate successful B2B Meetings at your event
-  description: We now have experience in organizing hundreds of events and we notice the question; “Where do we organize the physical meetings/business meetings at our event?” is not as simple as it sounds. Door:...
-  language: en
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 11768
-  word_count: 1650
-  main_headings: ['How to facilitate successful B2B Meetings at your event', 'How to facilitate successful B2B Meetings at your event', 'The various facilities for event meeting locations']
 
 - url: https://www.lively.nl/blogs/hoe-maak-je-een-event-de-reistijd-waard
   title: Hoe maak je een event de reistijd waard?
   description: Voor informatie hoef je steeds minder vaak naar een event. Ontdek hoe selectie, context en toegang fysieke events waardevoller maken dan wat deelnemers achter hun laptop kunnen krijgen.Door:
   language: nl
-  lastmod: 2026-11-05T13:02:13.810Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 8335
   word_count: 1163
   main_headings: ['Hoe maak je een event de reistijd waard?', '1. Hoe help je eventbezoekers met relevantie?', '2. Waarom heeft een goed event ruimte nodig tussen de sessies?']
 
-- url: https://www.lively.nl/blogs/hoe-standaardiseer-je-event-tech-zonder-dat-events-op-elkaar-lijken
-  title: Hoe standaardiseer je event tech zonder dat events op elkaar lijken?
-  description: Hoe organiseer je een consistente event tech-basis voor meerdere teams, zonder dat ieder event hetzelfde wordt? Over templates, integraties, rechten, personalisatie en de praktijk bij RVO.Door:
-  language: nl
-  lastmod: 2026-11-05T13:02:13.810Z
-  page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 10584
-  word_count: 1375
-  main_headings: ['Hoe standaardiseer je event tech zonder dat events op elkaar lijken?', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
+- url: https://www.lively.nl/en/blogs/how-to-make-an-event-worth-the-journey
+  title: How do you make an event worth the journey?
+  description: Make your event worth the journey. Discover how selection, context and access create value that attendees cannot get behind a laptop.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 12869
+  word_count: 1770
+  main_headings: ['How do you make an event worth the journey?', '1. How do you help event visitors find what is relevant?', '2. Why does a good event need space between sessions?']
+
+- url: https://www.lively.nl/de/blogs/wie-wird-ihr-event-die-anreise-wert
+  title: Wie wird Ihr Event die Anreise wert?
+  description: Machen Sie Ihr Event die Anreise wert: Auswahl, Kontext und Zugang schaffen Mehrwert, den Teilnehmende am Laptop nicht erhalten.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8693
+  word_count: 1035
+  main_headings: ['Wie wird Ihr Event die Anreise wert?', '1. Wie helfen Sie Eventbesuchern, relevante Inhalte zu finden?', '2. Warum braucht ein gutes Event Freiraum zwischen den Sessions?']
 
 - url: https://www.lively.nl/blogs/is-je-eventorganisatie-klaar-voor-meer-technologie
   title: Is je eventorganisatie klaar voor meer technologie
   description: Waarom processen, eigenaarschap en eventdata de basis vormen voor effectieve eventtechnologie.Door:
   language: nl
-  lastmod: 2026-11-12T11:18:18.884Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 8016
   word_count: 1062
   main_headings: ['Is je eventorganisatie klaar voor meer technologie', 'Waar zit de bottleneck in eventorganisatie?', 'Wanneer wordt slimmere eventtech interessant?']
+
+- url: https://www.lively.nl/en/blogs/is-your-event-organisation-ready-for-more-technology
+  title: Is your event organisation ready for more technology?
+  description: Why clear processes, ownership and consistent event data are the foundation for effective event technology.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 12514
+  word_count: 1694
+  main_headings: ['Is your event organisation ready for more technology?', 'Where is the bottleneck in event management?', 'When does smarter event technology become useful?']
+
+- url: https://www.lively.nl/de/blogs/ist-ihre-eventorganisation-bereit-fuer-mehr-technologie
+  title: Ist Ihre Eventorganisation bereit für mehr Technologie?
+  description: Warum klare Prozesse, Verantwortlichkeiten und konsistente Eventdaten die Grundlage für wirksame Eventtechnologie bilden.
+  language: de-DE
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8362
+  word_count: 961
+  main_headings: ['Ist Ihre Eventorganisation bereit für mehr Technologie?', 'Wo liegt der Engpass in der Eventorganisation?', 'Wann wird intelligentere Eventtechnologie interessant?']
 
 - url: https://www.lively.nl/en/blogs/keuzestress-koppelingen-en-chaos-tijd-voor-helderheid-in-je-event-tech
   title: Stress, connections and chaos? Time for clarity in your event tech
@@ -2188,9 +2450,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 8501
-  word_count: 1121
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 9511
+  word_count: 1259
   main_headings: ['Stress, connections and chaos? Time for clarity in your event tech', '\u200d', 'More Trends, developments and news']
 
 - url: https://www.lively.nl/blogs/keuzestress-koppelingen-en-chaos-tijd-voor-helderheid-in-je-event-tech
@@ -2199,7 +2461,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 4811
   word_count: 613
   main_headings: ['Keuzestress, koppelingen en chaos? Tijd voor helderheid in je event tech', '\u200d', 'Meer Trends, ontwikkelingen en nieuws']
@@ -2210,9 +2472,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 4381
-  word_count: 485
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 5239
+  word_count: 585
   main_headings: ['Zu viele Systeme, Schnittstellen und Chaos? Zeit für Klarheit in Ihrer Veranstaltungstechnik', '\u200d', 'Meer Trends, ontwikkelingen en nieuws']
 
 - url: https://www.lively.nl/blogs/lively-als-event-tech-agency
@@ -2221,31 +2483,29 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 3369
   word_count: 391
   main_headings: ['Lively als event tech agency: strategische inzet van eventsoftware en integraties', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/en/blogs/lively-als-event-tech-agency
   title: Lively as event tech agency: strategic use of event software and integrations
-  description: Door: Event Inspiration
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7125
-  word_count: 903
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8135
+  word_count: 1041
   main_headings: ['Lively as event tech agency: strategic use of event software and integrations', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/de/blogs/lively-als-event-tech-agency
   title: Lively als Eventtech-Agentur: strategischer Einsatz von Eventsoftware und Integrationen
-  description: Door: Inspiration für Veranstaltungen
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 2595
-  word_count: 249
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 3453
+  word_count: 349
   main_headings: ['Lively als Eventtech-Agentur: strategischer Einsatz von Eventsoftware und Integrationen', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
 
 - url: https://www.lively.nl/blogs/lively-bewijst-dat-eventtechnologie-geen-hoofdpijndossier-meer-hoeft-te-zijn
@@ -2254,32 +2514,63 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 3359
   word_count: 389
   main_headings: ['Lively bewijst dat eventtechnologie geen hoofdpijndossier meer hoeft te zijn', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/en/blogs/lively-bewijst-dat-eventtechnologie-geen-hoofdpijndossier-meer-hoeft-te-zijn
   title: Lively proves that event technology no longer has to be a headache file
-  description: Door: Bas Veldkamp
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7112
-  word_count: 904
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8122
+  word_count: 1042
   main_headings: ['Lively proves that event technology no longer has to be a headache file', 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/de/blogs/lively-bewijst-dat-eventtechnologie-geen-hoofdpijndossier-meer-hoeft-te-zijn
   title: Lively bewijst dat eventtechnologie geen hoofdpijndossier meer hoeft te zijn
-  description: Door: Bas Veldkamp
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 2568
-  word_count: 249
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 3426
+  word_count: 349
   main_headings: ['Lively bewijst dat eventtechnologie geen hoofdpijndossier meer hoeft te zijn', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
+
+- url: https://www.lively.nl/de/blogs/lively-gewinnt-rvo-ausschreibung-eventtechnologie
+  title: Lively gewinnt RVO-Ausschreibung für Eventtechnologie
+  description: RVO wählt Lively für Eventtechnologie: Registrierung, Websites, Badges, Networking, Datenanalysen und Dienstleistungen vor Ort.
+  language: de-DE
+  lastmod: 2026-11-28T07:13:29.304Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 5395
+  word_count: 565
+  main_headings: ['Lively gewinnt RVO-Ausschreibung für Eventtechnologie', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
+
+- url: https://www.lively.nl/blogs/lively-tech-agency-wint-aanbesteding-rvo-voor-event-technologie
+  title: Lively Tech Agency wint aanbesteding RVO voor event technologie
+  description: Door:
+  language: nl
+  lastmod: 2026-11-28T07:13:29.304Z
+  page_type: blogs
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
+  content_length: 5226
+  word_count: 634
+  main_headings: ['Lively Tech Agency wint aanbesteding RVO voor event technologie', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
+
+- url: https://www.lively.nl/en/blogs/lively-wins-rvo-event-technology-tender
+  title: Lively wins RVO's event technology tender
+  description: RVO has selected Lively for event technology: registration, websites, badges, networking, data analysis and on-site services.
+  language: en
+  lastmod: 2026-11-28T07:13:29.304Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 9803
+  word_count: 1280
+  main_headings: ["Lively wins RVO's event technology tender", 'More Trends, developments and news', 'We are happy to help you']
 
 - url: https://www.lively.nl/blogs/lively-implementatiepartner-van-grip-software-voor-rai-en-jaarbeurs
   title: Lively implementatiepartner van Grip software voor RAI en Jaarbeurs
@@ -2287,7 +2578,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 5841
   word_count: 743
   main_headings: ['Lively implementatiepartner van Grip software voor RAI en Jaarbeurs', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
@@ -2298,9 +2589,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 5050
-  word_count: 603
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 5908
+  word_count: 703
   main_headings: ['Lively implementatiepartner van Grip software voor RAI en Jaarbeurs', 'Meer Trends, ontwikkelingen en nieuws', 'Wir helfen Ihnen gerne weiter']
 
 - url: https://www.lively.nl/en/blogs/lively-implementation-partner-of-grip-software-for-rai-and-jaarbeurs
@@ -2309,21 +2600,10 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-03T09:56:43.427Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 9462
-  word_count: 1251
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10472
+  word_count: 1389
   main_headings: ['Lively implementation partner of Grip software for RAI and Jaarbeurs', 'More Trends, developments and news', 'We are happy to help you']
-
-- url: https://www.lively.nl/blogs/lively-tech-agency-wint-aanbesteding-rvo-voor-event-technologie
-  title: Lively Tech Agency wint aanbesteding RVO voor event technologie
-  description: Door:
-  language: nl
-  lastmod: 2025-12-08T09:48:40.077Z
-  page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 5226
-  word_count: 634
-  main_headings: ['Lively Tech Agency wint aanbesteding RVO voor event technologie', 'Meer Trends, ontwikkelingen en nieuws', 'We helpen je graag verder']
 
 - url: https://www.lively.nl/blogs/netwerkprofielen
   title: Verschillende Netwerkprofielen
@@ -2331,7 +2611,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 8962
   word_count: 1271
   main_headings: ['Verschillende Netwerkprofielen', 'Netwerkprofielen', 'Zes netwerkprofielen die elke organisator zou moeten kennen']
@@ -2342,9 +2622,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 8171
-  word_count: 1131
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 9029
+  word_count: 1231
   main_headings: ['Verschillende Netwerkprofielen', 'Netwerkprofielen', 'Zes netwerkprofielen die elke organisator zou moeten kennen']
 
 - url: https://www.lively.nl/en/blogs/network-profiles
@@ -2353,9 +2633,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 12147
-  word_count: 1736
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 13157
+  word_count: 1874
   main_headings: ['Network profiles', 'Network profiles', 'Six network profiles that every organizer should know']
 
 - url: https://www.lively.nl/de/blogs/on-site-badge-druck-teurer-als-sie-glauben-aber-jeden-euro-wert
@@ -2364,9 +2644,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T13:08:08.335Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 5229
-  word_count: 602
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 6087
+  word_count: 702
   main_headings: ['Badge-Druck vor Ort: Teurer als Sie glauben und trotzdem jeden Euro wert', 'Badge-Druck vor Ort: Teurer als Sie denken und trotzdem jeden Euro wert', 'Meer Trends, ontwikkelingen en nieuws']
 
 - url: https://www.lively.nl/blogs/on-site-badge-printing-duurder-dan-je-denkt-en-toch-elke-euro-waard
@@ -2375,7 +2655,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T13:08:08.335Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 5728
   word_count: 732
   main_headings: ['On-site badge printing: duurder dan je denkt en toch elke euro waard', 'On-site badge printing: duurder dan je denkt en toch elke euro waard', 'Meer Trends, ontwikkelingen en nieuws']
@@ -2386,53 +2666,19 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T13:08:08.335Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 9457
-  word_count: 1248
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10467
+  word_count: 1386
   main_headings: ['On-site badge printing: more expensive than you think and still worth every euro', 'On-site badge printing: more expensive than you think and still worth every euro', 'More Trends, developments and news']
-
-- url: https://www.lively.nl/en/blogs/on-site-badge-printing-at-your-event-everything-you-need-to-know
-  title: On-site badge printing at your event: everything you need to know
-  description: On-site badge printing is very important role in the first impression of events. Whether you choose colorful prints that attract attention or simple labels, the options are extensive and the choice...
-  language: en
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 24393
-  word_count: 3680
-  main_headings: ['On-site badge printing at your event: everything you need to know', '1. What exactly is on-site badge printing?', '2. Why do we (still) use badges?']
-
-- url: https://www.lively.nl/blogs/on-site-badge-printing-op-je-event-alles-wat-je-moet-weten
-  title: On-site badge printing op je event: alles wat je moet weten
-  description: Het succes van elk evenement begint bij de eerste indruk die je maakt. On-site badge printing speelt daar een belangrijke rol in. Of je nu kiest voor kleurrijke prints die de aandacht trekken of ju...
-  language: nl
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 12510
-  word_count: 1782
-  main_headings: ['On-site badge printing op je event: alles wat je moet weten', '1. Wat is on-site badge printing eigenlijk?', '2. Waarom gebruiken we (nog) badges?']
-
-- url: https://www.lively.nl/de/blogs/on-site-badge-printing-op-je-event-alles-wat-je-moet-weten
-  title: On-site badge printing op je event: alles wat je moet weten
-  description: Het succes van elk evenement begint bij de eerste indruk die je maakt. On-site badge printing speelt daar een belangrijke rol in. Of je nu kiest voor kleurrijke prints die de aandacht trekken of ju...
-  language: de-DE
-  lastmod: 2026-06-03T14:01:35.633Z
-  page_type: de
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 11719
-  word_count: 1642
-  main_headings: ['On-site badge printing op je event: alles wat je moet weten', '1. Wat is on-site badge printing eigenlijk?', '2. Waarom gebruiken we (nog) badges?']
 
 - url: https://www.lively.nl/en/blogs/this-is-how-we-look-at-event-data
   title: This is how we look at Event Data
-  description: Door: Lively
   language: en
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 11283
-  word_count: 1561
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 12293
+  word_count: 1699
   main_headings: ['This is how we look at Event Data', 'This is how we look at Event Data', 'More Trends, developments and news']
 
 - url: https://www.lively.nl/blogs/zo-kijken-we-naar-event-data
@@ -2441,76 +2687,86 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 8050
   word_count: 1088
   main_headings: ['Zo kijken we naar Event Data', 'Zo kijken we naar Event Data', 'Meer Trends, ontwikkelingen en nieuws']
 
 - url: https://www.lively.nl/de/blogs/zo-kijken-we-naar-event-data
   title: Zo kijken we naar Event Data
-  description: Door: Lively
   language: de-DE
   lastmod: 2026-06-03T14:01:35.633Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 7259
-  word_count: 948
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 8117
+  word_count: 1048
   main_headings: ['Zo kijken we naar Event Data', 'Zo kijken we naar Event Data', 'Meer Trends, ontwikkelingen en nieuws']
 
 - url: https://www.lively.nl/en/blogs/tinder-for-business-events-the-power-of-matchmaking-software
   title: Tinder for business events? The power of matchmaking software
   description: As an event organizer, you're always looking for new ways to improve the quality of your event. A good way to get this done is to make it easier for participants to get in touch with each other. Af...
   language: en
-  lastmod: 2026-06-03T14:01:35.633Z
+  lastmod: 2026-11-28T07:00:51.300Z
   page_type: en
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 10939
-  word_count: 1523
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 11949
+  word_count: 1661
   main_headings: ['Tinder for business events? The power of matchmaking software', 'Why use a matchmaking tool?', 'How exactly does such a B2B matchmaking tool work?']
+
+- url: https://www.lively.nl/de/blogs/tinder-fuer-business-events-matchmaking-software
+  title: Tinder für Business-Events? Die Kraft von Matchmaking
+  description: Bringen Sie bei Business-Events die richtigen Menschen zusammen. Erfahren Sie, wie B2B-Matchmaking Profile, Interessen und Meetings verbindet.
+  language: de-DE
+  lastmod: 2026-11-28T07:00:51.300Z
+  page_type: de
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 7072
+  word_count: 799
+  main_headings: ['Tinder für Business-Events? Die Kraft von Matchmaking', 'Warum sollten Sie ein Matchmaking-Tool nutzen?', 'Wie funktioniert ein B2B-Matchmaking-Tool genau?']
 
 - url: https://www.lively.nl/blogs/tinder-voor-zakelijke-events-de-kracht-van-matchmaking-software
   title: Tinder voor zakelijke events? De kracht van matchmaking software
   description: Als eventorganisator ben je altijd op zoek naar nieuwe manieren om de kwaliteit van je evenement te verbeteren. Een goede manier om dit voor elkaar te krijgen is door deelnemers makkelijker met elk...
   language: nl
-  lastmod: 2026-06-03T14:01:35.633Z
+  lastmod: 2026-11-28T07:00:51.300Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 7481
   word_count: 1035
   main_headings: ['Tinder voor zakelijke events? De kracht van matchmaking software', 'Waarom zou je gebruik maken van een matchmaking tool?', 'Hoe werkt zo’n B2B matchmaking tool nu precies?']
 
-- url: https://www.lively.nl/de/blogs/tinder-voor-zakelijke-events-de-kracht-van-matchmaking-software
-  title: Tinder voor zakelijke events? De kracht van matchmaking software
-  description: Als eventorganisator ben je altijd op zoek naar nieuwe manieren om de kwaliteit van je evenement te verbeteren. Een goede manier om dit voor elkaar te krijgen is door deelnemers makkelijker met elk...
+- url: https://www.lively.nl/de/blogs/was-passiert-nach-dem-event-mit-ihren-eventdaten
+  title: Was passiert nach dem Event mit Ihren Eventdaten?
+  description: Verbinden Sie Registrierung, Anwesenheit, Engagement und CRM-Nachbereitung zu einem Datenfluss und machen Sie die Wirkung Ihrer Events besser messbar.
   language: de-DE
-  lastmod: 2026-06-03T14:01:35.633Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: de
-  tags: ['software', 'blog', 'event', 'app']
-  content_length: 6690
-  word_count: 895
-  main_headings: ['Tinder voor zakelijke events? De kracht van matchmaking software', 'Waarom zou je gebruik maken van een matchmaking tool?', 'Hoe werkt zo’n B2B matchmaking tool nu precies?']
-
-- url: https://www.lively.nl/blogs/van-no-show-management-naar-attendance-management
-  title: Van no-show management naar attendance management
-  description: Kijk vóór de eventdag naar betrokkenheid in plaats van pas naar de lege stoel. Zo verschuif je van no-show management naar attendance management.Door:
-  language: nl
-  lastmod: 2026-11-05T13:02:13.810Z
-  page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
-  content_length: 8518
-  word_count: 1184
-  main_headings: ['Van no-show management naar attendance management', 'Wat is het verschil tussen no-show management en attendance management?', 'Welke signalen zeggen iets over de betrokkenheid van eventbezoekers?']
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 10245
+  word_count: 1193
+  main_headings: ['Was passiert nach dem Event mit Ihren Eventdaten?', 'Die Eventregistrierung ist erst der Anfang', 'Registrierung ist nicht dasselbe wie Anwesenheit']
 
 - url: https://www.lively.nl/blogs/wat-gebeurt-er-met-jouw-eventdata-na-registratie
   title: Wat gebeurt er met jouw eventdata na het evenement
   description: Wat gebeurt er met eventdata na registratie? Lees hoe registratie, attendance, engagement en CRM-opvolging samen een bruikbare dataflow vormen.Door:
   language: nl
-  lastmod: 2026-11-12T11:18:18.884Z
+  lastmod: 2026-11-28T08:02:23.399Z
   page_type: blogs
-  tags: ['software', 'registratie', 'blog', 'event', 'app']
+  tags: ['software', 'blog', 'app', 'registratie', 'event']
   content_length: 9375
   word_count: 1261
   main_headings: ['Wat gebeurt er met jouw eventdata na het evenement', 'Eventregistratie is enkel de start', 'Registratie is niet hetzelfde als attendance']
+
+- url: https://www.lively.nl/en/blogs/what-happens-to-your-event-data-after-the-event
+  title: What happens to your event data after the event?
+  description: Connect registration, attendance, engagement and CRM follow-up in one data flow. Discover how event data helps make your event's impact measurable.
+  language: en
+  lastmod: 2026-11-28T08:02:23.399Z
+  page_type: en
+  tags: ['blog', 'event', 'app', 'software']
+  content_length: 13987
+  word_count: 1935
+  main_headings: ['What happens to your event data after the event?', 'Event registration is only the beginning', 'Registration is not the same as attendance']
 
 - url: https://www.lively.nl/type-event/beurs-registratie-en-beursapp
   title: Beursapp & Beurs Registratie | Slimme Technologie voor Beurzen en Exposities
@@ -2518,7 +2774,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T12:56:53.415Z
   page_type: type-event
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 7356
   word_count: 882
   main_headings: ['Beurzen & Exposities', 'Registratie', 'Exposantenhandboek & Taken']
@@ -2529,9 +2785,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T12:56:53.415Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 7702
-  word_count: 827
+  tags: ['event', 'app', 'software']
+  content_length: 7802
+  word_count: 821
   main_headings: ['Messen', 'Registrierung', 'Ausstellerhandbuch und Aufgaben']
 
 - url: https://www.lively.nl/en/type-event/tradeshow-registration-and-tradeshowapp
@@ -2540,9 +2796,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T12:56:53.415Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 6831
-  word_count: 846
+  tags: ['event', 'app', 'software']
+  content_length: 7141
+  word_count: 886
   main_headings: ['Tradeshows & Exhibitions', 'Registration', 'Exhibitor Handbook & Tasks']
 
 - url: https://www.lively.nl/de/type-event/community-und-networking-events
@@ -2551,9 +2807,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 8354
-  word_count: 898
+  tags: ['event', 'app', 'software']
+  content_length: 9730
+  word_count: 1034
   main_headings: ['Community- und Netzwerkveranstaltungen', 'Registrierung', 'Sponsoring und Display-Werbung']
 
 - url: https://www.lively.nl/type-event/netwerkapp-voor-community-events
@@ -2562,9 +2818,9 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: type-event
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 9254
-  word_count: 1114
+  tags: ['event', 'app', 'registratie', 'software']
+  content_length: 9066
+  word_count: 1088
   main_headings: ['Community, Summits, Netwerk', 'Registratie', 'Sponsoring & Advertenties']
 
 - url: https://www.lively.nl/en/type-event/network-for-community-events
@@ -2573,9 +2829,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 7625
-  word_count: 949
+  tags: ['event', 'app', 'software']
+  content_length: 9195
+  word_count: 1145
   main_headings: ['Community, Summits, Networking', 'Registration', 'Sponsorships & Advertisements']
 
 - url: https://www.lively.nl/type-event/congres-registratie-en-congresapp
@@ -2584,7 +2840,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: type-event
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 9045
   word_count: 1076
   main_headings: ['Congressen & Conferenties', 'Event website', 'Workshop & Sessie Registratie']
@@ -2595,9 +2851,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 7322
-  word_count: 915
+  tags: ['event', 'app', 'software']
+  content_length: 8744
+  word_count: 1097
   main_headings: ['Conferences', 'Event website', 'Workshop & Session Registration']
 
 - url: https://www.lively.nl/de/type-event/kongresse-und-konferenzen
@@ -2606,9 +2862,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 8086
-  word_count: 862
+  tags: ['event', 'app', 'software']
+  content_length: 9346
+  word_count: 978
   main_headings: ['Kongresse & Konferenzen', 'Event-Website', 'Registrierung für Workshops und Sessions']
 
 - url: https://www.lively.nl/type-event/event-registratie-voor-marketing-events
@@ -2617,7 +2873,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: type-event
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 6896
   word_count: 826
   main_headings: ['Field Marketing & Relatie Events', 'Uitnodigingen & Reminders', 'Mobile Event App']
@@ -2628,9 +2884,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 6536
-  word_count: 803
+  tags: ['event', 'app', 'software']
+  content_length: 7014
+  word_count: 863
   main_headings: ['Field Marketing & Relationship Events', 'Invitations & Reminders', 'Mobile Event App']
 
 - url: https://www.lively.nl/de/type-event/event-und-kundenmarketing
@@ -2639,9 +2895,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6847
-  word_count: 725
+  tags: ['event', 'app', 'software']
+  content_length: 7281
+  word_count: 765
   main_headings: ['Event- und Kundenmarketing', 'Einladungen und Erinnerungen', 'Mobile Event-App']
 
 - url: https://www.lively.nl/en/type-event/event-software-for-online-events-and-webinars
@@ -2650,9 +2906,9 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T12:55:56.891Z
   page_type: en
-  tags: ['software', 'event', 'app']
-  content_length: 5770
-  word_count: 707
+  tags: ['event', 'app', 'software']
+  content_length: 5992
+  word_count: 735
   main_headings: ['Online & Hybride Events', 'Invitations & Reminders', 'Registration']
 
 - url: https://www.lively.nl/type-event/event-software-voor-online-events-en-webinars
@@ -2661,7 +2917,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T12:55:56.891Z
   page_type: type-event
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 6172
   word_count: 733
   main_headings: ['Online & Hybride Events', 'Uitnodigingen & Reminders', 'Registratie']
@@ -2672,9 +2928,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T12:55:56.891Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 6452
-  word_count: 671
+  tags: ['event', 'app', 'software']
+  content_length: 6646
+  word_count: 689
   main_headings: ['Online & Hybrid-Events', 'Einladungen und Erinnerungen', 'Registrierung']
 
 - url: https://www.lively.nl/type-event/opendag-registratie-en-opendag-app
@@ -2683,7 +2939,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T12:56:27.329Z
   page_type: type-event
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 6763
   word_count: 813
   main_headings: ['Recruitment & Open dagen', 'Registratie', 'Workshop & Sessie Registratie']
@@ -2694,7 +2950,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T12:56:27.329Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 6608
   word_count: 817
   main_headings: ['Recruitment & Open Days', 'Registration', 'Workshop & Session Registration']
@@ -2705,9 +2961,9 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T12:56:27.329Z
   page_type: de
-  tags: ['software', 'event', 'app', 'registratie']
-  content_length: 7030
-  word_count: 743
+  tags: ['event', 'app', 'software']
+  content_length: 6958
+  word_count: 729
   main_headings: ['Recruiting & Campus-Events', 'Registrierung', 'Registrierung für Workshops und Sessions']
 
 - url: https://www.lively.nl/en/videos/7-common-restrictions-in-event-software
@@ -2715,7 +2971,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T19:36:58.957Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2179
   word_count: 240
   main_headings: ['7 common restrictions in event software', 'We are happy to help you', 'Get in touch']
@@ -2725,7 +2981,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T19:36:58.957Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2348
   word_count: 221
   main_headings: ['7 häufige Einschränkungen bei Event-Software', 'Wir helfen Ihnen gerne weiter', 'Kostenloses Erstgespräch']
@@ -2735,7 +2991,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T19:36:58.957Z
   page_type: videos
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2243
   word_count: 242
   main_headings: ['7 veel voorkomende beperkingen in event software', 'We helpen je graag verder', 'Vrijblijvend gesprek']
@@ -2745,7 +3001,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: videos
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2096
   word_count: 216
   main_headings: ['Boost het aantal registraties met deze functionaliteiten uit event tech', 'We helpen je graag verder', 'Vrijblijvend gesprek']
@@ -2755,7 +3011,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2058
   word_count: 219
   main_headings: ['Boost the number of registrations with these features from event tech', 'We are happy to help you', 'Get in touch']
@@ -2765,7 +3021,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2208
   word_count: 200
   main_headings: ['Erhöhen Sie die Anzahl der Anmeldungen mit diesen Event-Technologie Optionen', 'Wir helfen Ihnen gerne weiter', 'Kostenloses Erstgespräch']
@@ -2775,7 +3031,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2191
   word_count: 239
   main_headings: ['Considerations for using event management software alongside your CRM/Marketing Platform', 'We are happy to help you', 'Get in touch']
@@ -2785,7 +3041,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2362
   word_count: 221
   main_headings: ['Ideen zu dem Thema: Integration Eventmanagement-Software mit Ihrer CRM-/Marketingplattform', 'Wir helfen Ihnen gerne weiter', 'Kostenloses Erstgespräch']
@@ -2795,7 +3051,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: videos
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2253
   word_count: 242
   main_headings: ['Overwegingen om event management software te gebruiken naast je CRM / Marketing Platform', 'We helpen je graag verder', 'Vrijblijvend gesprek']
@@ -2805,7 +3061,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: videos
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 2234
   word_count: 236
   main_headings: ['Ticketing software vs. Registratie Software', 'We helpen je graag verder', 'Vrijblijvend gesprek']
@@ -2815,7 +3071,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2190
   word_count: 237
   main_headings: ['Ticketing software vs. Registration Software', 'We are happy to help you', 'Get in touch']
@@ -2825,7 +3081,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-22T10:59:53.446Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 2372
   word_count: 217
   main_headings: ['Ticketing-Software vs. Registrierungs-Software wo liegen die Unterschiede?', 'Wir helfen Ihnen gerne weiter', 'Kostenloses Erstgespräch']
@@ -2835,7 +3091,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-09-29T07:23:53.359Z
   page_type: vacatures
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 7977
   word_count: 1011
   main_headings: ['Account Executive - Event Technology (NL/ENG)', 'Word jij de commerciële motor achter de volgende groeifase van Lively?\u200d', 'Over Lively']
@@ -2845,7 +3101,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-04-08T11:31:05.167Z
   page_type: vacatures
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 7806
   word_count: 1086
   main_headings: ['Content & Growth Marketeer (NL/ENG)', 'Bouw mee aan de zichtbaarheid van een groeiend event tech bureau', 'Over de rol']
@@ -2855,7 +3111,7 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: vacatures
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 5971
   word_count: 814
   main_headings: ['Onsite Registratie & Support Specialist (NL)', 'Over deze baan', 'Vereisten']
@@ -2865,7 +3121,7 @@ Data-Removal-Request: info@lively.nl
   language: en
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: en
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 5896
   word_count: 840
   main_headings: ['Onsite Registration & Support Specialist', 'About this job', 'Requirements']
@@ -2875,7 +3131,7 @@ Data-Removal-Request: info@lively.nl
   language: de-DE
   lastmod: 2025-10-20T12:07:21.499Z
   page_type: de
-  tags: ['software', 'event', 'app']
+  tags: ['event', 'app', 'software']
   content_length: 6590
   word_count: 800
   main_headings: ['Spezialist für Registrierung und Support vor Ort (NL)', 'Über diesen Job', 'Anforderungen']
@@ -2885,17 +3141,17 @@ Data-Removal-Request: info@lively.nl
   language: nl
   lastmod: 2026-08-18T12:03:18.939Z
   page_type: vacatures
-  tags: ['software', 'event', 'app', 'registratie']
+  tags: ['event', 'app', 'registratie', 'software']
   content_length: 3987
   word_count: 468
   main_headings: ['Technisch project manager (NL)', 'Werkzaamheden', 'Wat bieden wij jou aan']
 
 
 # Website Statistics
-# Total pages analyzed: 267
-# Total word count: 214,469
-# Average words per page: 803
-# Languages: en, nl, de-DE
-# Page types: bedankt-prijsberekening-utm-nooverride-1, blogs, bedankt-utm-nooverride-1, videos, staging, congressen-conferenties, event-badge-printing, event-app, vacatures, demo-aanvragen, nieuwsbrief, prijzen, contact, prijsberekening, event-software, home, type-event, privacy-policy-cookie-policy, bedankt-nieuwsbrief, kennis, alternatief-momice, bedankt-demo-aanvragen, de, en, expertise, over-ons, cases
+# Total pages analyzed: 293
+# Total word count: 250,078
+# Average words per page: 853
+# Languages: en, de-DE, nl
+# Page types: contact, alternatief-momice, demo-aanvragen, vacatures, congressen-conferenties, bedankt-demo-aanvragen, home, de, privacy-policy-cookie-policy, en, expertise, nieuwsbrief, cases, type-event, kennis, prijzen, unknown, videos, event-software, over-ons, prijsberekening, staging, bedankt-prijsberekening-utm-nooverride-1, event-app, event-badge-printing, blogs, bedankt-nieuwsbrief, bedankt-utm-nooverride-1
 
-# Generated on: 2026-11-23 12:02:12
+# Generated on: 2026-11-30 13:12:57
